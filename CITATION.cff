@@ -19,7 +19,7 @@ keywords:
   - Lean 4
   - Mathlib
   - least counterexample
-doi: 10.5281/zenodo.24912432  # DOI de concept ; remplacer par le DOI de la version 2.0.0 attribué par Zenodo
+doi: 10.5281/zenodo.24944358
 repository-code: "https://github.com/SaloneJJ/collatz-thin-families"
 preferred-citation:
   type: article
@@ -32,3 +32,10 @@ preferred-citation:
   year: 2026
   status: preprint
   notes: "Version 2 (December 2026). arXiv and HAL identifiers to be added after deposit."
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24912432
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.24944358
+    description: "Version 2.0.0"
