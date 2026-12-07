@@ -1,0 +1,260 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,tabularx}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{theoA}{Theorem A}
+\newtheorem*{theoB}{Theorem B}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\T}{\mathcal{T}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\renewcommand{\P}{\mathbb{P}}
+
+\title{Coalescence along thin exponential families\\in the Collatz problem}
+\author{Jean-Jacques Salone\thanks{ORCID: \href{https://orcid.org/0009-0001-1033-5694}{0009-0001-1033-5694}}\\
+\small CRREF, INSPE de l'académie de la Guadeloupe, Université des Antilles}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $T$ be the shortcut Collatz map. For a $2$-adic integer $y$, follow the pair $(y,3y+2)$ through the canonical pair process of Said Duran and Leen. Recent preprints of Leen, and of Petojevi\'c and Tamura, imply that the set of $y$ for which this process is not absorbed within $t$ steps of $T$ has Haar measure $O(t^{-1/2})$, and that this set is a union of classes modulo $2^t$. We transfer this bound to thin exponential families. For odd $c$, the orbits of $2^{n-1}c-1$ and $2^nc-1$ reach the pair $(y_n,3y_n+2)$ with $y_n=3^{n-1}c-1$. For all $n\le N$ except at most $O(N/\sqrt{\log N})$ of them, the process started at this pair is absorbed within $\lfloor\log_2N\rfloor$ steps, and the orbits of $2^nc-1$ and $2^{n-1}c-1$ merge. For the Mersenne numbers $2^n-1$, this gives a merger with $2^{n-1}-1$ with a rate. For $M_k=2\cdot8^k-5$ and $N_k=2^{3k}-5$, with $k$ even, the orbits reach a pair $(x_k,3x_k+2)$, and lifting the exponent gives the same kind of bound for the even $k\le K$, with horizon $\lfloor\log_2K\rfloor$, and also along the lacunary sequences $k=2^jr$. In each certified case, the larger number is not the least counterexample to the Collatz conjecture. These bounds are asymptotic: with the known values of the constants they are uninformative in any computable range, and we report the observed frequencies separately. A direct computation shows that the orbits of $M_k$ and $N_k$ merge for every even $k\le20\,000$.
+\end{abstract}
+
+\section{Introduction}
+
+Let $T$ be the shortcut map, $T(n)=n/2$ for even $n$ and $T(n)=(3n+1)/2$ for odd $n$. It extends to the ring $\Z_2$ of $2$-adic integers, which we equip with the normalized Haar measure $\mu$. On odd integers, let $\T(n)=(3n+1)/2^{\nu_2(3n+1)}$ be the accelerated map. Its iterates are the odd terms of the orbits of $T$. If the orbit of a positive integer $X$ merges with the orbit of a smaller positive integer, then $X$ is not the least counterexample to the Collatz conjecture.
+
+Density results say little about a thin family such as the Mersenne numbers $2^n-1$: they form a set of density zero. We show that coalescence results give, for such families, an exact merger with a smaller integer, for almost every exponent, with an asymptotic rate and a logarithmic horizon. The constants are large, and Section~\ref{sec:limits} compares the bounds with computations.
+
+The input is a recent theory of the coalescence of two orbits~\cite{Duran,LeenSync,LeenRates,PT}. Write one orbit as an affine function of the other, $Y=3^sX+D$, and apply $T$ to both. Under $\mu$, the state $(s,D)$ evolves as a Markov chain driven by the parities of the base, which are independent fair coins. It is used by Said Duran in his proof of Gao's conjecture on consecutive integers~\cite{Duran,Gao}. Leen proved a uniform estimate for its absorption time, counted in steps of $T$~\cite{LeenSync,LeenRates}, and Petojevi\'c and Tamura extended such estimates to other maps~\cite{PT}. The pair $(y,3y+2)$ is the state $(1,2)$, and the consecutive pair $(X,X+1)$ leads to it in one step when $X$ is even. This gives the bound we need (Theorem~\ref{thm:pair}). The pair $(n,3n+2)$ already appears in Burson's work~\cite{Burson}, and Ahmed~\cite{Ahmed} studies the coupling of an odd $N$ with $2N+1$ and $4N+3$. Her Theorem~2.1 shows that the orbits of $N$ and $2N+1$ merge when the first valuation larger than $1$ along the orbit of $N$ equals $2$. For $N=2^{n-1}c-1$, this covers the exponents with $3^{n-1}c\equiv3\pmod4$, that is, half of them. The content of Theorem~A lies in the other half.
+
+The second ingredient is a run along a negative cycle. For $X=2^mq-1$ with $q$ odd, the first $m$ steps of $T$ are odd and give $3^mq-1$: the orbit follows the fixed point $-1$ of $T$. Applied to $2^nc-1$ and to $2^{n-1}c-1$, this gives the pair $(y_n,3y_n+2)$ with $y_n=3^{n-1}c-1$ (Lemma~\ref{lem:mersenne}). The powers of $3$ then make $y_n$ visit the classes modulo $2^W$ with controlled multiplicity. Let $\tau(y)$ be the absorption time of the pair process started at $(y,3y+2)$ (Definition~\ref{def:A}).
+
+\begin{theoA}
+There is an absolute constant $C$ such that, for every odd $c\ge1$ and every $N\ge8$, the number of $n\in[2,N]$ with $\tau(3^{n-1}c-1)>W=\lfloor\log_2N\rfloor$ is at most $5Np_W\le CN/\sqrt{\log N}$, where $p_W$ is the measure of non-absorption at horizon $W$ (Definition~\ref{def:A}). For every other $n\in[2,N]$, there is $t\le\lfloor\log_2N\rfloor$ with $T^{n-1+t}(2^{n-1}c-1)=T^{n+t}(2^nc-1)$, so the orbits of $2^nc-1$ and $2^{n-1}c-1$ merge. In particular, the orbit of the Mersenne number $2^n-1$ merges with the orbit of $2^{n-1}-1$ for all $n\le N$ outside a set of at most $CN/\sqrt{\log N}$ exponents.
+\end{theoA}
+
+The family $M_k=2\cdot8^k-5$ follows the cycle $\{-5,-7\}$ of $\T$ for $2k$ steps, which raise it to $2\cdot9^k-5$. For odd $k$, $M_k\equiv2\pmod3$ and $(2M_k-1)/3<M_k$ is an antecedent. For a positive even $k$, a second run, along $-1$, of length $\nu_2(k)$ leads to the pair $(x_k,3x_k+2)$ against the smaller number $N_k=2^{3k}-5$ (Theorem~\ref{thm:trains}). Here the equidistribution of $x_k$ comes from lifting the exponent (Lemma~\ref{lem:transfer}).
+
+\begin{theoB}
+There is an absolute constant $C$ such that, for every $K\ge3$, the number of positive even integers $k\le K$ with $\tau(x_k)>\lfloor\log_2K\rfloor$ is at most $CK/\sqrt{\log K}$. For every other even $k\le K$, the orbits of $M_k$ and $N_k<M_k$ merge.
+\end{theoB}
+
+Proposition~\ref{prop:lacunary} gives a bound of the same kind along the lacunary sequences $k=2r,4r,8r,\dots$, with $r$ odd and fixed. It does not follow from Theorem~B, since these exponents form a set of density zero.
+
+Tao's theorem~\cite{Tao} and the present results control different observables. Tao shows that, for almost every starting integer in the sense of logarithmic density, the orbit attains values below any bound that tends to infinity. Here we control a relation between two orbits, for almost every exponent of a thin family in the sense of natural density. Merging with the orbit of a smaller integer does not mean that the orbit visits this integer, nor that the merger point is smaller than the start. It only shows that the start is not the least counterexample. The criterion is sufficient but not necessary (Section~\ref{sec:limits}), and a proof for every exponent would contain a statement of Collatz type on explicit integers, which a measure argument cannot provide.
+
+\section{The pair process and the coalescence of $y$ and $3y+2$}
+
+We follow Leen's description of the canonical pair process~\cite[\S2]{LeenSync}. Two entries are linked by $Y=3^sX+D$, with $s\ge0$, $D\in\Z$ and an orientation that says which entry is the base $X$. A step applies $T$ simultaneously to both entries. With $\epsilon$ the parity of the current base, the transitions are
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+condition & new $(s,D)$ & new base\\
+\midrule
+$D$ even, $\epsilon=0$ & $(s,D/2)$ & $T(X)$\\
+$D$ even, $\epsilon=1$ & $(s,(3D+1-3^s)/2)$ & $T(X)$\\
+$D$ odd, $s\ge1$, $\epsilon=0$ & $(s+1,(3D+1)/2)$ & $T(X)$\\
+$D$ odd, $s\ge1$, $\epsilon=1$ & $(s-1,(D-3^{s-1})/2)$ & $T(X)$\\
+$D$ odd, $s=0$, $\epsilon=0$ & $(1,(3D+1)/2)$ & $T(X)$\\
+$D$ odd, $s=0$, $\epsilon=1$ & $(1,(1-3D)/2)$ & $T(Y)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last row exchanges the roles of the entries. The state $(0,0)$ is absorbing. The signed level, equal to $s$ up to the orientation, changes at each step by the difference of the parities of the two original entries~\cite[Lemma~2.2]{LeenSync}.
+
+\begin{definition}\label{def:A}
+For $y\in\Z_2$, start the process from the state $(1,2)$ with base $y$, so that the entries are $y$ and $3y+2$. Let $\tau(y)\in\{0,1,\dots\}\cup\{\infty\}$ be the first time, counted in simultaneous steps of $T$, at which the state equals $(0,0)$. Let $p_t=\mu\{y\in\Z_2:\tau(y)>t\}$.
+\end{definition}
+
+Absorption is stronger than the equality of the two values at a common time. For $y=-1$, the two entries are equal from the start, and the state stays at $(1,2)$. For positive integers, the two orbits may also enter the cycle $\{1,2\}$ separately and in phase, with different numbers of odd steps; the values are then equal at a common time without absorption.
+
+\begin{theorem}[after Leen and Petojevi\'c--Tamura]\label{thm:pair}
+\begin{enumerate}
+\item The event $\{\tau(y)\le t\}$ depends only on $y\bmod2^t$.
+\item If $y$ is an integer and $\tau(y)=t<\infty$, then $T^t(y)=T^t(3y+2)$.
+\item There is an absolute constant $C_0$ with $p_t\le C_0\,t^{-1/2}$ for every $t\ge1$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Under $\mu$, the base at each step has law $\mu$ given the past, and the first $t$ parities determine the class of the initial base modulo $2^t$~\cite[Lemma~2.1]{LeenSync}. This gives item 1. Directly: the transitions depend only on the parities of the two entries, so the state at time $t$ is a function of the first $t$ parities of $y$ and of $3y+2$ under $T$, and both are determined by $y\bmod2^t$. Item 2 holds because, at absorption, $s=0$ and $D=0$, so the two tracked entries, which are $T^t(y)$ and $T^t(3y+2)$, are equal. For item 3, let $q_t$ be the probability that the process started at $(0,1)$, that is, from the consecutive pair $(X,X+1)$ with $X$ of law $\mu$, is not absorbed within $t$ steps. Given that $X$ is even, write $X=2y$. Then $y$ has law $\mu$, and
+\[
+\bigl(T(X),T(X+1)\bigr)=(y,3y+2),
+\]
+which is the state $(1,(3\cdot1+1)/2)=(1,2)$ with base $y$. So $q_{t+1}\ge\frac12\,p_t$. Leen's uniform pair absorption theorem~\cite[Theorem~1.5]{LeenSync}, also~\cite[Theorem~2.11]{LeenRates}, states that, for the process started at $(0,D)$ with $D\in\Z$ and a Haar-distributed base, the first hitting time $\tau$ of $(0,0)$, measured in simultaneous shortcut steps, satisfies $\P_{(0,D)}(\tau>h)\le B_0\sqrt{(1+\log(1+|D|))/h}$ for every real $h\ge1$, with an absolute constant $B_0$. With $D=1$, this gives $p_t\le2q_{t+1}\le2B_0\sqrt{(1+\log2)/(t+1)}$. Petojevi\'c and Tamura state a bound of the same form~\cite[Theorems~13.19 and~13.49]{PT}.
+\end{proof}
+
+\begin{remark}
+These are preprints. We use only the bound of item 3, in the clock of the shortcut map, for the consecutive pair. Leen also shows~\cite[Theorem~7.3]{LeenRates} that, from every state $(s,D)\ne(0,0)$ with $s\ge0$ and $D\in\Z[\tfrac13]$, absorption is almost sure and $\sqrt t\,\P_{s,D}(\tau>t)$ converges to a positive constant. The author obtained independently, after these preprints and without knowledge of them, a different proof that the pair $(y,3y+2)$ is absorbed almost surely, through a martingale counting the steps that a cylinder still determines. It is not reproduced here.
+\end{remark}
+
+If $X$ and $X'$ are positive integers with $T^a(X')=y$ and $T^b(X)=3y+2$, and $\tau(y)=t<\infty$, then $T^{a+t}(X')=T^{b+t}(X)$, so the orbits of $X$ and $X'$ merge.
+
+\section{Families along the fixed point $-1$}
+
+\begin{lemma}\label{lem:mersenne}
+Let $c$ be odd and $n\ge1$. For $0\le i\le n$, $T^i(2^nc-1)=3^i2^{n-i}c-1$. In particular, for $n\ge2$ and $y_n=3^{n-1}c-1$,
+\[
+T^{n-1}(2^{n-1}c-1)=y_n\qquad\text{and}\qquad T^n(2^nc-1)=3y_n+2.
+\]
+\end{lemma}
+
+\begin{proof}
+If $m\ge1$ and $q$ is odd, $2^mq-1$ is odd and $T(2^mq-1)=(3\cdot2^mq-2)/2=3\cdot2^{m-1}q-1$. Induction on $i$ gives the first claim, and $3^nc-1=3(3^{n-1}c-1)+2$.
+\end{proof}
+
+\begin{lemma}\label{lem:three}
+For $W\ge3$, the powers of $3$ modulo $2^W$ are exactly the $2^{W-2}$ classes congruent to $1$ or $3$ modulo $8$, and $3$ has order $2^{W-2}$.
+\end{lemma}
+
+\begin{proof}
+Lifting the exponent gives $\nu_2(3^m-1)=1$ for odd $m$ and $\nu_2(3^m-1)=2+\nu_2(m)$ for even $m\ge2$. So $3^m\equiv1\pmod{2^W}$ if and only if $2^{W-2}\mid m$. The $2^{W-2}$ distinct powers are congruent to $1$ or $3$ modulo $8$, and there are $2^{W-2}$ such classes.
+\end{proof}
+
+\begin{proof}[Proof of Theorem A]
+Let $W=\lfloor\log_2N\rfloor\ge3$. By Lemma~\ref{lem:three}, as $n$ runs through $2^{W-2}$ consecutive integers, $y_n=3^{n-1}c-1$ runs exactly once through each class of the set $\{c\,u-1:u\equiv1,3\pmod8\}$ modulo $2^W$. By item 1 of Theorem~\ref{thm:pair}, the condition $\tau(y_n)>W$ depends on $y_n\bmod2^W$, and exactly $p_W2^W$ classes modulo $2^W$ satisfy it. Each of them corresponds to at most one class of $n$ modulo $2^{W-2}$, which contains at most $N/2^{W-2}+1$ integers $n\le N$. Since $2^W\le N$ and $W\ge\frac12\log_2N$, the number of $n\le N$ with $\tau(y_n)>W$ is at most
+\[
+p_W2^W\Bigl(\frac{N}{2^{W-2}}+1\Bigr)\le5Np_W\le\frac{5\sqrt2\,C_0N}{\sqrt{\log_2N}}.
+\]
+For the other $n\ge2$, Lemma~\ref{lem:mersenne} and item 2 of Theorem~\ref{thm:pair} give $T^{n-1+t}(2^{n-1}c-1)=T^{n+t}(2^nc-1)$ with $t=\tau(y_n)\le W$, and $2^{n-1}c-1\ge1$.
+\end{proof}
+
+\begin{remark}\label{rem:half}
+If $3^{n-1}c\equiv3\pmod4$, then $y_n\equiv2\pmod4$ and the process is absorbed in two steps: $(1,2)\to(1,1)\to(0,0)$. This is the case covered by Ahmed's theorem~\cite[Theorem~2.1]{Ahmed}. It occurs for every second $n$; for $c=1$, for the even $n$. The families $c$ and $3c$ give the same pairs up to a shift of $n$, since $y_n(3c)=y_{n+1}(c)$.
+\end{remark}
+
+\begin{remark}[Size of the constants]\label{rem:const}
+An exhaustive enumeration of the classes modulo $2^t$ gives $p_4=9/16$, $p_8=1/2$, $p_{12}\approx0.4734$ and $p_{16}\approx0.4568$. The bound $5Np_W$ is smaller than $N$ only if $p_W<1/5$. If $p_t\sqrt t$ stays above its value $1.82$ at $t=16$, this requires $W>81$, hence $N>2^{81}$. Theorem~A, Theorem~B and Proposition~\ref{prop:lacunary} are thus asymptotic statements. The horizon $\lfloor\log_2N\rfloor$ is imposed by the method: $N$ exponents control the classes of the base only modulo about $2^{\log_2N}$.
+\end{remark}
+
+\section{The family $2\cdot8^k-5$}
+
+\begin{theorem}\label{thm:trains}
+Let $k$ be a positive even integer, $j=\nu_2(k)$ and $u=(9^k-1)/2^{j+3}$. Then $u$ is odd, and the following three statements hold.
+\begin{enumerate}
+\item For $c,n\ge1$ and $0\le i\le n$, $\T^{2i}(2c\cdot8^n-5)=2c\cdot9^i8^{n-i}-5$, with successive valuations $1,2,1,2,\dots$
+\item $\T^{2k+1+j}(M_k)=-1+2\cdot3^{j+1}u$.
+\item With $x_k=2\cdot3^ju-1$, we have $\T^{2k+j}(N_k)=x_k$ and $\T^{2k+j+1}(M_k)=3x_k+2$.
+\end{enumerate}
+In particular $x_k\equiv1\pmod4$, and if the orbits of $x_k$ and $3x_k+2$ merge, then the orbits of $M_k$ and of $N_k<M_k$ merge.
+\end{theorem}
+
+\begin{proof}
+Lifting the exponent gives $\nu_2(9^k-1)=3+\nu_2(k)$, so $u$ is odd, and $x_k=2u\cdot3^j-1\equiv1\pmod4$. For item 1, let $X=2c\cdot9^i8^{n-i}-5$ with $i<n$. Then $3X+1=2(3c\cdot9^i8^{n-i}-7)$, with an odd factor, and $3(3c\cdot9^i8^{n-i}-7)+1=4(2c\cdot9^{i+1}8^{n-i-1}-5)$, again with an odd factor. Item 1 with $c=1$ and $n=k$ gives $\T^{2k}(M_k)=2\cdot9^k-5$. Next, $3(2\cdot9^k-5)+1=2(3\cdot9^k-7)$ and $3\cdot9^k-7=4(3\cdot2^{j+1}u-1)$, hence the valuation $3$ and the value $-1+3\cdot2^{j+1}u$. If $x=-1+2^mq$ with $q$ odd and $m\ge2$, then $3x+1=2(3\cdot2^{m-1}q-1)$ and $\T(x)=-1+3\cdot2^{m-1}q$. We apply this remark $j$ times, from $m=j+1$ down to $m=2$, which gives item 2. For item 3, item 2 gives $\T^{2k+j+1}(M_k)=3x_k+2$. On the side of $N_k=8\cdot8^{k-1}-5$, item 1 with $c=4$ and $n=k-1$ gives $\T^{2k-2}(N_k)=8\cdot9^{k-1}-5$. Then $3(8\cdot9^{k-1}-5)+1=2(12\cdot9^{k-1}-7)$ and $3(12\cdot9^{k-1}-7)+1=4(9^k-5)=16(2^{j+1}u-1)$, of valuation exactly $4$. We finish with $j$ valuations $1$ as above. Finally $N_k=8^k-5<2\cdot8^k-5=M_k$.
+\end{proof}
+
+The iterates of $\T$ are odd terms of the orbits of $T$, so $x_k$ and $3x_k+2$ lie on the orbits of $N_k$ and $M_k$ under $T$, and the certification of Section~2 applies.
+
+\begin{lemma}\label{lem:transfer}
+Fix $j\ge1$ and let, for odd $r$, $u_j(r)=(9^{2^jr}-1)/2^{j+3}$. Then $\nu_2(u_j(r)-u_j(r'))=\nu_2(r-r')$ for $r\ne r'$. For every $W\ge1$, the map $r\mapsto x=2\cdot3^ju_j(r)-1$ induces a bijection from the odd residues modulo $2^W$ onto the residue classes of $1+4\Z_2$ modulo $2^{W+1}$.
+\end{lemma}
+
+\begin{proof}
+We have $u_j(r)-u_j(r')=9^{2^jr'}(9^{2^j(r-r')}-1)/2^{j+3}$, and lifting the exponent gives $\nu_2(9^m-1)=3+\nu_2(m)$ for $m\ne0$. So $r\mapsto u_j(r)\bmod2^W$ depends only on $r\bmod2^W$ and is injective on odd residues. Since $u_j(r)$ is odd, it is a bijection of the odd residues modulo $2^W$ onto themselves. Finally $u\mapsto2\cdot3^ju-1$ maps the odd residues modulo $2^W$ bijectively onto the classes of $1+4\Z_2$ modulo $2^{W+1}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem B]
+Fix $j\ge1$ and a real $R\ge2$, let $W=\lfloor\log_2R\rfloor$, and count the odd $r\le R$ with $\tau(x_{2^jr})>W+1$. By item 1 of Theorem~\ref{thm:pair}, this condition depends on $x_{2^jr}\bmod2^{W+1}$, and exactly $p_{W+1}2^{W+1}$ classes modulo $2^{W+1}$ satisfy it. By Lemma~\ref{lem:transfer}, each of them comes from at most one odd class of $r$ modulo $2^W$, which contains at most $R/2^W+1\le2R/2^W$ integers $r\le R$. The count is thus at most $4Rp_{W+1}\le4C_0R/\sqrt{\log_2R}$.
+
+Now let $K\ge3$ and $j_0=\lfloor\frac12\log_2K\rfloor$. For $1\le j\le j_0$, apply this bound with $R=K/2^j\ge\sqrt K$, so that $\log_2R\ge\frac12\log_2K$ and $W+1\le\lfloor\log_2K\rfloor$. Summing over $j$ gives at most $4\sqrt2\,C_0K/\sqrt{\log_2K}$ even $k=2^jr\le K$, $j\le j_0$, with $\tau(x_k)>\lfloor\log_2K\rfloor$. The even $k\le K$ with $\nu_2(k)>j_0$ are multiples of $2^{j_0+1}>\sqrt K$, so there are fewer than $\sqrt K$ of them. For the other $k$, Theorem~\ref{thm:pair} and Theorem~\ref{thm:trains} give the merger of the orbits of $M_k$ and $N_k$.
+\end{proof}
+
+\begin{proposition}\label{prop:lacunary}
+There is an absolute constant $C$ such that, for every odd $r\ge1$ and every $J\ge16$,
+\[
+\#\bigl\{1\le j\le J:\ \tau(x_{2^jr})>\lfloor\log_2J\rfloor\bigr\}\le\frac{CJ}{\sqrt{\log J}}.
+\]
+In particular, the integers $j$ for which the orbits of $M_{2^jr}$ and $N_{2^jr}$ merge have natural density $1$. This holds for $r=1$, that is, for $k=2^j$.
+\end{proposition}
+
+\begin{proof}
+Let $u_j=(9^{2^jr}-1)/2^{j+3}$, so that $x_{2^jr}=2\cdot3^ju_j-1$. Since $9^{2^{j+1}r}-1=(9^{2^jr}-1)(9^{2^jr}+1)$ and $9^{2^jr}=1+2^{j+3}u_j$, we have $u_{j+1}=u_j+2^{j+2}u_j^2$. So $(u_j)$ converges in $\Z_2$ to an odd limit $U_r$, with $u_j\equiv U_r\pmod{2^{j+2}}$. Let $W=\lfloor\log_2J\rfloor\ge4$, and set aside the fewer than $W$ indices $j<W$. For $j\ge W$,
+\[
+x_{2^jr}\equiv2\cdot3^jU_r-1\pmod{2^W},
+\]
+and this class determines $3^jU_r\bmod2^{W-1}$. Since $U_r$ is odd and $3$ has order $2^{W-3}$ modulo $2^{W-1}$ (Lemma~\ref{lem:three}), distinct residues of $j$ modulo $2^{W-3}$ give distinct classes of $x_{2^jr}$ modulo $2^W$. Exactly $p_W2^W$ classes modulo $2^W$ satisfy $\tau>W$, and each comes from at most one residue of $j$ modulo $2^{W-3}$, which contains at most $J/2^{W-3}+1$ values $j\le J$. The number of exceptional $j$ is thus at most
+\[
+W+p_W2^W\Bigl(\frac{J}{2^{W-3}}+1\Bigr)\le W+9Jp_W\le W+\frac{9C_0J}{\sqrt W}.
+\]
+For the other $j$, Theorems~\ref{thm:pair} and~\ref{thm:trains} give the merger.
+\end{proof}
+
+Lemma~\ref{lem:transfer} fixes $j=\nu_2(k)$ and lets the odd part vary, while Proposition~\ref{prop:lacunary} fixes the odd part and lets $j$ vary. Its bound counts the tested lacunary indices, not all $k\le K$.
+
+\section{A common mechanism}
+
+In both families, the number follows a negative cycle of the map for a long time: the fixed point $-1$ of $T$ for $2^nc-1$, the cycle $\{-5,-7\}$ of $\T$ and then $-1$ for $M_k$. Along such a run, the number has the form (cycle point)${}+2^a3^bq$, and each step trades a power of $2$ for a power of $3$. Comparing two members of a family at the end of their runs produces the affine relation $Y=3X+2$, that is, the state $(1,2)$ of the pair process. The control of the classes of the base modulo $2^W$ then comes from the arithmetic of the powers of $3$: directly for $2^nc-1$, through lifting the exponent for $M_k$. We do not know which other families, for instance those along the cycle of $-17$, lead to a state $(s,D)$ with $D\in\Z[\tfrac13]$ and a base with controlled classes.
+
+\section{Limits of the criterion and computations}\label{sec:limits}
+
+Three notions must be kept apart for a reduced pair $(y,3y+2)$ coming from integers: (i) absorption of the pair process, which is the criterion of the theorems; (ii) equality of the two values at a common time of $T$; (iii) a common value reached at possibly different times. Each implies the next, and (iii) suffices for the merger of the orbits of the original numbers. In our computations, (ii) without (i) occurs only when the two orbits enter the cycle $\{1,2\}$ separately and in phase.
+
+The criterion is not necessary. For $n=3$ and $c=1$, the reduced pair is $(8,26)$, and $T^5(26)=8$: the orbits of $8$ and $26$ end in the cycle $\{1,2\}$ with opposite phases, so the certificate on the reduced pair fails. The original numbers $7$ and $3$ still have a common value, $T^7(7)=T(3)=5$, and since the shift $6$ is even, their orbits end up equal at equal times. For $k=10$, the first common value of the orbits of $x_{10}$ and $3x_{10}+2$ is $20$, with $T^{61}(3x_{10}+2)=T^{164}(x_{10})=20$, and these orbits never meet at a common time.
+
+The table gives, for each range, the number of exponents for which each of the notions (i), (ii) and (iii) fails for the reduced pair: not absorbed, no equality at a common time, no common value found. The program is \texttt{campagne\_familles.py}; the ranges up to $20\,000$ were run on the Exocet cluster.
+
+\medskip
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+family, range & exponents & (i) fails & (ii) fails & (iii) fails\\
+\midrule
+$2^n-1$, $2\le n\le200$ & 199 & 43 & 27 & 0\\
+$2^n-1$, $2\le n\le2000$ & 1\,999 & 216 & 97 & 0\\
+$2^n-1$, $2\le n\le20\,000$ & 19\,999 & 872 & 438 & 0\\
+$2^n\cdot5-1$, $2\le n\le20\,000$ & 19\,999 & 733 & 332 & 0\\
+$2^n\cdot7-1$, $2\le n\le20\,000$ & 19\,999 & 804 & 407 & 0\\
+$2^n\cdot11-1$, $2\le n\le20\,000$ & 19\,999 & 875 & 336 & 0\\
+$M_k$, $k\le200$ even & 100 & 18 & 9 & 0\\
+$M_k$, $k\le2000$ even & 1\,000 & 83 & 34 & 0\\
+$M_k$, $k\le20\,000$ even & 10\,000 & 330 & 178 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+\medskip
+
+This table concerns absorption at an unbounded horizon, which the theorems do not control. The proportion of non-absorbed pairs decreases slowly: from $N=5000$ to $N=20\,000$ it goes from $7.86\,\%$ to $4.36\,\%$ for $2^n-1$ and from $6.00\,\%$ to $3.30\,\%$ for $M_k$, a factor close to $1.8$. This is compatible with a heuristic in which the orbits of an exponent $n$ have length proportional to $n$ and the tail of absorption decays like $t^{-1/2}$, which would give a cumulative proportion of order $N^{-1/2}$; we do not prove it. At the horizon of the theorems, the frequencies are much higher, in agreement with Remark~\ref{rem:const}: for the Mersenne numbers, $\tau(y_n)>\lfloor\log_2N\rfloor$ for $123$ of the $255$ exponents $2\le n\le2^8$, $479$ of $1023$ for $N=2^{10}$, $1879$ of $4095$ for $N=2^{12}$ and $7411$ of $16\,383$ for $N=2^{14}$; for $M_k$, $\tau(x_k)>\lfloor\log_2K\rfloor$ for $64$ of the $128$ even $k\le256$ and $247$ of $512$ for $K=1024$. By Remark~\ref{rem:half}, half of the exponents $n$ are absorbed in two steps, so most of the others are not absorbed within the horizon in this range. No finite table can confirm or refute a density limit.
+
+An actual failure of merger would imply that at least one of the two positive integer orbits never reaches $1$. For every positive even $k\le20\,000$, we found indices $a_k,b_k$ with $\T^{a_k}(x_k)=\T^{b_k}(3x_k+2)$. They were computed on the Exocet cluster by the program \texttt{certif\_indices.py}, and all $10\,000$ pairs $(a_k,b_k)$ were checked by the independent program \texttt{verif\_indices.py}, which recomputes $x_k$ from its definition, checks the identities of Theorem~\ref{thm:trains} on $M_k$ and $N_k$, and checks $\T^{a_k}(x_k)=\T^{b_k}(3x_k+2)$. The largest of these numbers $M_k$ has $60\,001$ binary digits, and the maximum of $a_k+b_k$ is $304\,918$, reached for $k=19\,906$. The pairs $(a_k,b_k)$ are archived with the programs.
+
+\paragraph{Formal verification.} The deterministic identities of this paper are checked in Lean~4 with Mathlib, in the file \texttt{SyracuseFamilles.lean}: Lemma~\ref{lem:mersenne}, the one-step reduction of the consecutive pair to $(y,3y+2)$, the conservation of the relation $Y=3^sX+D$ by the six rows of the kernel, the two-step absorption of Remark~\ref{rem:half}, the algebraic identities of Theorem~\ref{thm:trains} and the recurrence $u_{j+1}=u_j+2^{j+2}u_j^2$. The theorems depend only on the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The probabilistic input (item 3 of Theorem~\ref{thm:pair}), the lifting-the-exponent lemmas and the counting arguments of Theorems~A and~B are not formalized.
+
+\section*{Data and code availability}
+
+The programs, the Lean file, the summaries of the computations and the source of this paper are archived at \url{https://doi.org/10.5281/zenodo.XXXXXXX} and available at \url{https://github.com/SaloneJJ/collatz-thin-families}. The programs are distributed under the MIT license, the data under the CC~BY~4.0 license.
+
+\section*{Acknowledgements}
+
+Computational tests have been performed using Exocet, the cluster of the Centre Commun de Calcul Intensif of the Universit\'e des Antilles.
+
+\section*{Use of artificial intelligence}
+
+AI assistance was used in the mathematical research and preparation of this manuscript. The computations, the search for the statements, the proofs, the search of the literature and the writing were carried out with the assistance of the language model Claude (Anthropic). The Lean~4 proofs of the deterministic identities (file \texttt{SyracuseFamilles.lean}, see the paragraph on formal verification) were written with the same assistance and checked by the Lean kernel; they do not cover the probabilistic input nor the counting arguments. The author checked the whole text and is responsible for it.
+
+\begin{thebibliography}{9}
+\bibitem{Ahmed} M. M. Ahmed, The intricate labyrinth of Collatz sequences, preprint, 2016. arXiv:1602.01617
+\bibitem{Burson} R. Burson, Integer representations and trajectories of the $3x+1$ problem, preprint, 2019. arXiv:1906.10566
+\bibitem{Duran} O. J. Said Duran, Consecutive integers coalesce with density one under the Collatz map: a formally verified proof of a conjecture of Gao, preprint, version 1, 27 September 2026. \url{https://doi.org/10.5281/zenodo.23003524}
+\bibitem{Gao} G.-G. Gao, On consecutive numbers of the same height in the Collatz problem, \emph{Discrete Math.} 112 (1993), 261--267.
+\bibitem{LeenRates} D. Leen, Exact rates in Collatz synchronization, preprint, version 1, 9 October 2026. \url{https://doi.org/10.5281/zenodo.23268751}
+\bibitem{LeenSync} D. Leen, Quantitative synchronization of Collatz trajectories, preprint, October 2026. \url{https://doi.org/10.5281/zenodo.23268755}
+\bibitem{PT} A. Petojevi\'c and S. Tamura, Coalescence of orbits, natural density of invariant sets and primes for Collatz-type maps, preprint, version 1, 29 November 2026. arXiv:2611.39424
+\bibitem{Tao} T. Tao, Almost all orbits of the Collatz map attain almost bounded values, \emph{Forum Math. Pi} 10 (2022), e12. \url{https://doi.org/10.1017/fmp.2022.8}
+\end{thebibliography}
+
+\end{document}

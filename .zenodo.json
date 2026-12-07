@@ -1,0 +1,26 @@
+{
+  "title": "Coalescence along thin exponential families in the Collatz problem: code, Lean verification and data",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Salone, Jean-Jacques",
+      "affiliation": "CRREF, Université des Antilles",
+      "orcid": "0009-0001-1033-5694"
+    }
+  ],
+  "description": "Programs (Python 3), Slurm scripts, Lean 4 / Mathlib verification and computation summaries for the paper 'Coalescence along thin exponential families in the Collatz problem'. The paper transfers bounds on the coalescence of Collatz orbits to the families 2^n c - 1 (including the Mersenne numbers) and 2·8^k - 5. Computations run on the Exocet cluster of the Centre Commun de Calcul Intensif, Université des Antilles. AI assistance (Claude, Anthropic) was used in the research, the programs, the Lean proofs and the writing.",
+  "license": "MIT",
+  "keywords": [
+    "Collatz problem",
+    "3x+1",
+    "coalescence",
+    "Mersenne numbers",
+    "Lean 4",
+    "Mathlib"
+  ],
+  "language": "eng",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {"identifier": "https://github.com/SaloneJJ/collatz-thin-families", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

@@ -1,0 +1,50 @@
+Mk : 10000 exposants de 2 à 20000
+  jusqu'à 200 : 100 exposants ; non absorbés 18 (18.00 %) ; sans égalité à temps commun 9 (9.00 %)
+  jusqu'à 500 : 250 exposants ; non absorbés 34 (13.60 %) ; sans égalité à temps commun 17 (6.80 %)
+  jusqu'à 1000 : 500 exposants ; non absorbés 58 (11.60 %) ; sans égalité à temps commun 25 (5.00 %)
+  jusqu'à 2000 : 1000 exposants ; non absorbés 83 (8.30 %) ; sans égalité à temps commun 34 (3.40 %)
+  jusqu'à 3000 : 1500 exposants ; non absorbés 109 (7.27 %) ; sans égalité à temps commun 54 (3.60 %)
+  jusqu'à 5000 : 2500 exposants ; non absorbés 150 (6.00 %) ; sans égalité à temps commun 73 (2.92 %)
+  jusqu'à 10000 : 5000 exposants ; non absorbés 234 (4.68 %) ; sans égalité à temps commun 112 (2.24 %)
+  jusqu'à 20000 : 10000 exposants ; non absorbés 330 (3.30 %) ; sans égalité à temps commun 178 (1.78 %)
+  sans fusion directe trouvée : []
+mersenne_c1 : 19999 exposants de 2 à 20000
+  jusqu'à 200 : 199 exposants ; non absorbés 43 (21.61 %) ; sans égalité à temps commun 27 (13.57 %)
+  jusqu'à 500 : 499 exposants ; non absorbés 72 (14.43 %) ; sans égalité à temps commun 36 (7.21 %)
+  jusqu'à 1000 : 999 exposants ; non absorbés 128 (12.81 %) ; sans égalité à temps commun 64 (6.41 %)
+  jusqu'à 2000 : 1999 exposants ; non absorbés 216 (10.81 %) ; sans égalité à temps commun 97 (4.85 %)
+  jusqu'à 3000 : 2999 exposants ; non absorbés 296 (9.87 %) ; sans égalité à temps commun 122 (4.07 %)
+  jusqu'à 5000 : 4999 exposants ; non absorbés 393 (7.86 %) ; sans égalité à temps commun 184 (3.68 %)
+  jusqu'à 10000 : 9999 exposants ; non absorbés 576 (5.76 %) ; sans égalité à temps commun 297 (2.97 %)
+  jusqu'à 20000 : 19999 exposants ; non absorbés 872 (4.36 %) ; sans égalité à temps commun 438 (2.19 %)
+  sans fusion directe trouvée : []
+mersenne_c11 : 19999 exposants de 2 à 20000
+  jusqu'à 200 : 199 exposants ; non absorbés 63 (31.66 %) ; sans égalité à temps commun 37 (18.59 %)
+  jusqu'à 500 : 499 exposants ; non absorbés 111 (22.24 %) ; sans égalité à temps commun 75 (15.03 %)
+  jusqu'à 1000 : 999 exposants ; non absorbés 154 (15.42 %) ; sans égalité à temps commun 91 (9.11 %)
+  jusqu'à 2000 : 1999 exposants ; non absorbés 212 (10.61 %) ; sans égalité à temps commun 97 (4.85 %)
+  jusqu'à 3000 : 2999 exposants ; non absorbés 271 (9.04 %) ; sans égalité à temps commun 142 (4.73 %)
+  jusqu'à 5000 : 4999 exposants ; non absorbés 362 (7.24 %) ; sans égalité à temps commun 173 (3.46 %)
+  jusqu'à 10000 : 9999 exposants ; non absorbés 569 (5.69 %) ; sans égalité à temps commun 243 (2.43 %)
+  jusqu'à 20000 : 19999 exposants ; non absorbés 875 (4.38 %) ; sans égalité à temps commun 336 (1.68 %)
+  sans fusion directe trouvée : []
+mersenne_c5 : 19999 exposants de 2 à 20000
+  jusqu'à 200 : 199 exposants ; non absorbés 47 (23.62 %) ; sans égalité à temps commun 24 (12.06 %)
+  jusqu'à 500 : 499 exposants ; non absorbés 92 (18.44 %) ; sans égalité à temps commun 44 (8.82 %)
+  jusqu'à 1000 : 999 exposants ; non absorbés 121 (12.11 %) ; sans égalité à temps commun 55 (5.51 %)
+  jusqu'à 2000 : 1999 exposants ; non absorbés 214 (10.71 %) ; sans égalité à temps commun 105 (5.25 %)
+  jusqu'à 3000 : 2999 exposants ; non absorbés 260 (8.67 %) ; sans égalité à temps commun 120 (4.00 %)
+  jusqu'à 5000 : 4999 exposants ; non absorbés 330 (6.60 %) ; sans égalité à temps commun 167 (3.34 %)
+  jusqu'à 10000 : 9999 exposants ; non absorbés 522 (5.22 %) ; sans égalité à temps commun 238 (2.38 %)
+  jusqu'à 20000 : 19999 exposants ; non absorbés 733 (3.67 %) ; sans égalité à temps commun 332 (1.66 %)
+  sans fusion directe trouvée : []
+mersenne_c7 : 19999 exposants de 2 à 20000
+  jusqu'à 200 : 199 exposants ; non absorbés 46 (23.12 %) ; sans égalité à temps commun 25 (12.56 %)
+  jusqu'à 500 : 499 exposants ; non absorbés 95 (19.04 %) ; sans égalité à temps commun 37 (7.41 %)
+  jusqu'à 1000 : 999 exposants ; non absorbés 163 (16.32 %) ; sans égalité à temps commun 86 (8.61 %)
+  jusqu'à 2000 : 1999 exposants ; non absorbés 235 (11.76 %) ; sans égalité à temps commun 129 (6.45 %)
+  jusqu'à 3000 : 2999 exposants ; non absorbés 274 (9.14 %) ; sans égalité à temps commun 141 (4.70 %)
+  jusqu'à 5000 : 4999 exposants ; non absorbés 365 (7.30 %) ; sans égalité à temps commun 193 (3.86 %)
+  jusqu'à 10000 : 9999 exposants ; non absorbés 594 (5.94 %) ; sans égalité à temps commun 290 (2.90 %)
+  jusqu'à 20000 : 19999 exposants ; non absorbés 804 (4.02 %) ; sans égalité à temps commun 407 (2.04 %)
+  sans fusion directe trouvée : []

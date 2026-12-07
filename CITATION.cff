@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper and this archive."
+title: "Coalescence along thin exponential families in the Collatz problem: code, Lean verification and data"
+type: software
+authors:
+  - family-names: Salone
+    given-names: Jean-Jacques
+    affiliation: "CRREF, Université des Antilles"
+    orcid: "https://orcid.org/0009-0001-1033-5694"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: MIT
+keywords:
+  - Collatz problem
+  - 3x+1
+  - coalescence
+  - Mersenne numbers
+  - Lean 4
+# doi: 10.5281/zenodo.XXXXXXX
+repository-code: "https://github.com/SaloneJJ/collatz-thin-families"
+preferred-citation:
+  type: article
+  title: "Coalescence along thin exponential families in the Collatz problem"
+  authors:
+    - family-names: Salone
+      given-names: Jean-Jacques
+      affiliation: "CRREF, Université des Antilles"
+      orcid: "https://orcid.org/0009-0001-1033-5694"
+  year: 2026
+  status: preprint

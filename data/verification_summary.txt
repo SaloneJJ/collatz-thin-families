@@ -1,0 +1,4 @@
+verif_indices.py, Exocet job 93570 (400 tasks), December 2026
+values of k checked: 10000 (all even k from 2 to 20000)
+failures: none
+maximum of a_k + b_k: 304918 (k = 19906)
