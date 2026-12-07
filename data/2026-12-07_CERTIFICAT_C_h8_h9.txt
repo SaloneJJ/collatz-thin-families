@@ -1,0 +1,8 @@
+h=8  membre gauche de (C) = -749/128 = -5.851562
+  classes au-dessus de 1/3 : [(0, '1', 12), (1, '15/32', 3), (63, '17/32', 3), (65, '17/32', 3), (127, '15/32', 3)]
+h=9  membre gauche de (C) = -8627/256 = -33.699219
+  classes au-dessus de 1/3 : [(0, '1', 13), (1, '63/128', 3), (127, '65/128', 3), (129, '65/128', 3), (255, '63/128', 3)]
+
+Contrôles indépendants :
+- code SageMath de la relecture (multiplication de polynômes dans GF(998244353)), sur le Mac : scores h = 6..11 : 4008, 4092, -8988, -103524, -609652, -2961260 (score = 3N × membre gauche ; -8988 = 3·512·(-749/128)).
+- corrélations par FFT flottante arrondie (conteneur), h = 3..14 : premier score négatif à h = 8 ; ensuite toujours négatif ; classes au-dessus de 1/3 : 0, ±1, M/2 ± 1 seulement (h ≥ 8).

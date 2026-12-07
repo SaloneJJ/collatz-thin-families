@@ -13,6 +13,8 @@
 \newtheorem{corollary}[theorem]{Corollary}
 \newtheorem*{theoA}{Theorem A}
 \newtheorem*{theoB}{Theorem B}
+\newtheorem*{theoC}{Theorem C}
+\newtheorem*{theoD}{Theorem D}
 \theoremstyle{definition}
 \newtheorem{definition}[theorem]{Definition}
 \newtheorem{remark}[theorem]{Remark}
@@ -21,26 +23,28 @@
 \newcommand{\Z}{\mathbb{Z}}
 \newcommand{\Q}{\mathbb{Q}}
 \renewcommand{\P}{\mathbb{P}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\F}{\mathcal{F}}
 
 \title{Coalescence along thin exponential families\\in the Collatz problem}
 \author{Jean-Jacques Salone\thanks{ORCID: \href{https://orcid.org/0009-0001-1033-5694}{0009-0001-1033-5694}}\\
 \small CRREF, INSPE de l'académie de la Guadeloupe, Université des Antilles}
-\date{December 2026}
+\date{December 2026 (version 2)}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Let $T$ be the shortcut Collatz map. For a $2$-adic integer $y$, follow the pair $(y,3y+2)$ through the canonical pair process of Said Duran and Leen. Recent preprints of Leen, and of Petojevi\'c and Tamura, imply that the set of $y$ for which this process is not absorbed within $t$ steps of $T$ has Haar measure $O(t^{-1/2})$, and that this set is a union of classes modulo $2^t$. We transfer this bound to thin exponential families. For odd $c$, the orbits of $2^{n-1}c-1$ and $2^nc-1$ reach the pair $(y_n,3y_n+2)$ with $y_n=3^{n-1}c-1$. For all $n\le N$ except at most $O(N/\sqrt{\log N})$ of them, the process started at this pair is absorbed within $\lfloor\log_2N\rfloor$ steps, and the orbits of $2^nc-1$ and $2^{n-1}c-1$ merge. For the Mersenne numbers $2^n-1$, this gives a merger with $2^{n-1}-1$ with a rate. For $M_k=2\cdot8^k-5$ and $N_k=2^{3k}-5$, with $k$ even, the orbits reach a pair $(x_k,3x_k+2)$, and lifting the exponent gives the same kind of bound for the even $k\le K$, with horizon $\lfloor\log_2K\rfloor$, and also along the lacunary sequences $k=2^jr$. In each certified case, the larger number is not the least counterexample to the Collatz conjecture. These bounds are asymptotic: with the known values of the constants they are uninformative in any computable range, and we report the observed frequencies separately. A direct computation shows that the orbits of $M_k$ and $N_k$ merge for every even $k\le20\,000$.
+Let $T$ be the shortcut Collatz map. We prove two kinds of results for thin exponential families. The first is a transfer at logarithmic horizon after deterministic trains. For odd $c$, the orbits of $2^nc-1$ and $2^{n-1}c-1$ reach a pair $(y_n,3y_n+2)$. For all $n\le N$ outside $O(N/\sqrt{\log N})$ of them, the canonical pair process of Said Duran and Leen started there is absorbed within $\lfloor\log_2N\rfloor$ additional steps, and the two orbits merge. This includes the Mersenne numbers. For $M_k=2\cdot8^k-5$ and $N_k=2^{3k}-5$, $k$ even, lifting the exponent gives the same kind of bound, also along the lacunary sequences $k=2^jr$. The exponent $1/2$ used here appears in recent preprints of Leen and of Petojevi\'c and Tamura, and we also derive it from our own estimates. The second result is a finite mean absorption time for a trunk of witnesses. After their trains, the orbit of $M_k$ and those of the Mersenne numbers $2^{2k+1+s}-1$ become, in the $2$-adic model, a point $Y$ facing a trunk of witnesses. One witness, and indeed any fixed finite set of witnesses, has an infinite mean absorption time, with tail of order $t^{-1/2}$. The whole trunk absorbs $Y$ at a time $A$ with $\P(A>t)=O(t^{-\nu_0+\eta})$ for some $\nu_0>1$, so $\E[A]<\infty$. The main step is a first-moment budget for two witnesses on opposite sides, reduced to an integer inequality on the autocorrelations of the parity of $T^8$ modulo $2^9$. So, for all even $k\le K$ outside $O(K/(\log K)^{\nu_0-\eta})$ of them, the orbit of $M_k$ merges with that of a Mersenne number $2^E-1<M_k$. In each certified case the larger number is not the least counterexample to the Collatz conjecture. The bounds are asymptotic. Computations certify, for every even $k\le40\,000$, a merger of the orbit of $M_k$ with that of a smaller number, without the logarithmic horizon.
 \end{abstract}
 
 \section{Introduction}
 
-Let $T$ be the shortcut map, $T(n)=n/2$ for even $n$ and $T(n)=(3n+1)/2$ for odd $n$. It extends to the ring $\Z_2$ of $2$-adic integers, which we equip with the normalized Haar measure $\mu$. On odd integers, let $\T(n)=(3n+1)/2^{\nu_2(3n+1)}$ be the accelerated map. Its iterates are the odd terms of the orbits of $T$. If the orbit of a positive integer $X$ merges with the orbit of a smaller positive integer, then $X$ is not the least counterexample to the Collatz conjecture.
+Let $T$ be the shortcut map, $T(n)=n/2$ for even $n$ and $T(n)=(3n+1)/2$ for odd $n$. It extends to the ring $\Z_2$ of $2$-adic integers, which we equip with the normalized Haar measure $\mu$. On odd integers, let $\T(n)=(3n+1)/2^{\nu_2(3n+1)}$ be the accelerated map. Its iterates are the odd terms of the orbits of $T$. If the orbit of a positive integer $X$ merges with the orbit of a smaller positive integer, then $X$ is not the least counterexample to the Collatz conjecture. This does not say that the orbit of $X$ descends below $X$. The merger point may be larger than $X$. For the history and the classical framework of the problem, see Lagarias~\cite{Lagarias}.
 
 Density results say little about a thin family such as the Mersenne numbers $2^n-1$: they form a set of density zero. We show that coalescence results give, for such families, an exact merger with a smaller integer, for almost every exponent, with an asymptotic rate and a logarithmic horizon. The constants are large, and Section~\ref{sec:limits} compares the bounds with computations.
 
-The input is a recent theory of the coalescence of two orbits~\cite{Duran,LeenSync,LeenRates,PT}. Write one orbit as an affine function of the other, $Y=3^sX+D$, and apply $T$ to both. Under $\mu$, the state $(s,D)$ evolves as a Markov chain driven by the parities of the base, which are independent fair coins. It is used by Said Duran in his proof of Gao's conjecture on consecutive integers~\cite{Duran,Gao}. Leen proved a uniform estimate for its absorption time, counted in steps of $T$~\cite{LeenSync,LeenRates}, and Petojevi\'c and Tamura extended such estimates to other maps~\cite{PT}. The pair $(y,3y+2)$ is the state $(1,2)$, and the consecutive pair $(X,X+1)$ leads to it in one step when $X$ is even. This gives the bound we need (Theorem~\ref{thm:pair}). The pair $(n,3n+2)$ already appears in Burson's work~\cite{Burson}, and Ahmed~\cite{Ahmed} studies the coupling of an odd $N$ with $2N+1$ and $4N+3$. Her Theorem~2.1 shows that the orbits of $N$ and $2N+1$ merge when the first valuation larger than $1$ along the orbit of $N$ equals $2$. For $N=2^{n-1}c-1$, this covers the exponents with $3^{n-1}c\equiv3\pmod4$, that is, half of them. The content of Theorem~A lies in the other half.
+The input is a recent theory of the coalescence of two orbits~\cite{Duran,LeenSync,LeenRates,PT}. Write one orbit as an affine function of the other, $Y=3^sX+D$, and apply $T$ to both. Under $\mu$, the state $(s,D)$ evolves as a Markov chain driven by the parities of the base, which are independent fair coins. It is used by Said Duran in his proof of Gao's conjecture on consecutive integers~\cite{Duran,Gao}. Leen proved a uniform estimate for its absorption time, counted in steps of $T$~\cite{LeenSync,LeenRates}, and Petojevi\'c and Tamura extended such estimates to other maps~\cite{PT}. The pair $(y,3y+2)$ is the state $(1,2)$, and the consecutive pair $(X,X+1)$ leads to it in one step when $X$ is even. This gives the bound we need (Theorem~\ref{thm:pair}). Theorems~A and~B only use the exponent $1/2$, and Corollary~\ref{cor:selfcontained} derives it from the estimates of Section~\ref{sec:one}, which do not use these preprints. They remain the source of the method and of the sharp asymptotics. The pair $(n,3n+2)$ already appears in Burson's work~\cite{Burson}, and Ahmed~\cite{Ahmed} studies the coupling of an odd $N$ with $2N+1$ and $4N+3$. Her Theorem~2.1 shows that the orbits of $N$ and $2N+1$ merge when the first valuation larger than $1$ along the orbit of $N$ equals $2$. For $N=2^{n-1}c-1$, this covers the exponents with $3^{n-1}c\equiv3\pmod4$, that is, half of them. The content of Theorem~A lies in the other half.
 
 The second ingredient is a run along a negative cycle. For $X=2^mq-1$ with $q$ odd, the first $m$ steps of $T$ are odd and give $3^mq-1$: the orbit follows the fixed point $-1$ of $T$. Applied to $2^nc-1$ and to $2^{n-1}c-1$, this gives the pair $(y_n,3y_n+2)$ with $y_n=3^{n-1}c-1$ (Lemma~\ref{lem:mersenne}). The powers of $3$ then make $y_n$ visit the classes modulo $2^W$ with controlled multiplicity. Let $\tau(y)$ be the absorption time of the pair process started at $(y,3y+2)$ (Definition~\ref{def:A}).
 
@@ -54,9 +58,25 @@ The family $M_k=2\cdot8^k-5$ follows the cycle $\{-5,-7\}$ of $\T$ for $2k$ step
 There is an absolute constant $C$ such that, for every $K\ge3$, the number of positive even integers $k\le K$ with $\tau(x_k)>\lfloor\log_2K\rfloor$ is at most $CK/\sqrt{\log K}$. For every other even $k\le K$, the orbits of $M_k$ and $N_k<M_k$ merge.
 \end{theoB}
 
-Proposition~\ref{prop:lacunary} gives a bound of the same kind along the lacunary sequences $k=2r,4r,8r,\dots$, with $r$ odd and fixed. It does not follow from Theorem~B, since these exponents form a set of density zero.
+Proposition~\ref{prop:lacunary} gives a bound of the same kind along the lacunary sequences $k=2r,4r,8r,\dots$, with $r$ odd and fixed. It does not follow from Theorem~B, since these exponents form a set of density zero. The order $N/\sqrt{\log N}$ of Theorems~A and~B is the right one for the criterion and the horizon used (Proposition~\ref{prop:sharpAB}): at least $cN/\sqrt{\log N}$ exponents fail to be absorbed before the horizon. These are failures of the certificate. The orbits may still merge later.
 
-Tao's theorem~\cite{Tao} and the present results control different observables. Tao shows that, for almost every starting integer in the sense of logarithmic density, the orbit attains values below any bound that tends to infinity. Here we control a relation between two orbits, for almost every exponent of a thin family in the sense of natural density. Merging with the orbit of a smaller integer does not mean that the orbit visits this integer, nor that the merger point is smaller than the start. It only shows that the start is not the least counterexample. The criterion is sufficient but not necessary (Section~\ref{sec:limits}), and a proof for every exponent would contain a statement of Collatz type on explicit integers, which a measure argument cannot provide.
+Theorem~B uses one witness, $N_k$, and inherits the exponent $1/2$ of Theorem~\ref{thm:pair}. In Sections~\ref{sec:trunk}--\ref{sec:transferD} we use infinitely many. After its train, the orbit of $M_k$ reaches a point at distance $4$ from the corresponding point of the orbit of the Mersenne number $2^{2k+1}-1$, and neighbouring Mersenne numbers form pairs $(y,3y+2)$ (Lemma~\ref{lem:mersenne}). In the $2$-adic model this gives the trunk $\{3^sX-1:s\in\Z\}$ against $Y=X-5$, with $X$ Haar-distributed, and $A$ denotes the first time at which $Y$ is absorbed by a trunk point (Section~\ref{sec:trunk}).
+
+\begin{theoC}
+There is $\nu_0>1$ such that, for every $\eta>0$, there is $C_\eta$ with $\P(A_{R}>t)\le C_\eta\,t^{-\nu_0+\eta}$ whenever $t\ge2$ and $R$ is an integer with $R\ge t^{1/2}+1$. In particular $\P(A>t)=O(t^{-\nu_0+\eta})$ and $\E[A^\gamma]<\infty$ for $\gamma<\nu_0$; thus $\E[A]<\infty$. For a single trunk point, $\P(H_0>t)\asymp t^{-1/2}$.
+\end{theoC}
+
+\begin{theoD}
+With $\nu_0$ as in Theorem~C, for every $\eta>0$ there is $C'_\eta$ such that, for $K\ge4$, the number of even $k\le K$ for which there is no pair $(s,t)$ of integers with $|s|\le (\log_2K)^{1/2}+2$, $2k+s\ge0$ and $0\le t\le\lfloor\log_2K\rfloor$ satisfying
+\[
+T^{3k+t}(M_k)=T^{2k+s+t}\bigl(2^{2k+1+s}-1\bigr),\qquad o_{3k+t}(M_k)=o_{2k+s+t}\bigl(2^{2k+1+s}-1\bigr),
+\]
+is at most $C'_\eta\,K/(\log K)^{\nu_0-\eta}$. For every other even $k$ with $k\ge \log_2 K$, $M_k$ is not the least counterexample to the Collatz conjecture.
+\end{theoD}
+
+Here $o_n(x)$ is the number of odd terms among $x,T(x),\dots,T^{n-1}(x)$, and $t$ counts the shortcut steps added after the deterministic trains of Lemma~\ref{lem:trains}. The horizon $\lfloor\log_2K\rfloor$ is not an upper bound on merger times. It is the depth up to which the uniform count of classes gives a useful estimate, and an exception bound at this horizon holds a fortiori at every longer horizon. The constant $\nu_0-1$ is effective but very small. Simulations suggest that the true exponent is $3/2$, the exit exponent of a quadrant in a comparison model where the three instantaneous parities are independent and fair, so that the two gaps have correlation $-1/2$. In contrast, every fixed finite set of witnesses has an infinite mean absorption time (Proposition~\ref{prop:finite}): integrability needs witnesses recruited without bound. The proof has two steps. A first-moment budget (Proposition~\ref{prop:budget}) follows from a finite certificate (Lemma~\ref{lem:certificate}). A self-improvement turns the budget into a strict gain (Proposition~\ref{prop:strict}). The quadrant bound with exponent $1$ (Lemma~\ref{lem:quadrant}) is a first reference bound. The budget does not use it.
+
+Tao's theorem~\cite{Tao} and the present results control different observables. Tao shows that, for almost every starting integer in the sense of logarithmic density, the orbit attains values below any bound that tends to infinity. Here we control a relation between two orbits, for almost every exponent of a thin family in the sense of natural density. Merging with the orbit of a smaller integer does not mean that the orbit visits this integer, nor that the merger point is smaller than the start. It only shows that the start is not the least counterexample. It gives neither a finite stopping time below the start nor the convergence of the whole family. The criterion is sufficient but not necessary (Section~\ref{sec:limits}), and a proof for every exponent would contain a statement of Collatz type on explicit integers, which a measure argument cannot provide.
 
 \section{The pair process and the coalescence of $y$ and $3y+2$}
 
@@ -96,11 +116,11 @@ Under $\mu$, the base at each step has law $\mu$ given the past, and the first $
 \[
 \bigl(T(X),T(X+1)\bigr)=(y,3y+2),
 \]
-which is the state $(1,(3\cdot1+1)/2)=(1,2)$ with base $y$. So $q_{t+1}\ge\frac12\,p_t$. Leen's uniform pair absorption theorem~\cite[Theorem~1.5]{LeenSync}, also~\cite[Theorem~2.11]{LeenRates}, states that, for the process started at $(0,D)$ with $D\in\Z$ and a Haar-distributed base, the first hitting time $\tau$ of $(0,0)$, measured in simultaneous shortcut steps, satisfies $\P_{(0,D)}(\tau>h)\le B_0\sqrt{(1+\log(1+|D|))/h}$ for every real $h\ge1$, with an absolute constant $B_0$. With $D=1$, this gives $p_t\le2q_{t+1}\le2B_0\sqrt{(1+\log2)/(t+1)}$. Petojevi\'c and Tamura state a bound of the same form~\cite[Theorems~13.19 and~13.49]{PT}.
+which is the state $(1,(3\cdot1+1)/2)=(1,2)$ with base $y$. So $q_{t+1}\ge\frac12\,p_t$. Leen's uniform pair absorption theorem~\cite[Theorem~1.5]{LeenSync}, also~\cite[Theorem~2.11]{LeenRates}, states that, for the process started at $(0,D)$ with $D\in\Z$ and a Haar-distributed base, the first hitting time $\tau$ of $(0,0)$, measured in simultaneous shortcut steps, satisfies $\P_{(0,D)}(\tau>h)\le B_0\sqrt{(1+\log(1+|D|))/h}$ for every real $h\ge1$, with an absolute constant $B_0$. With $D=1$, this gives $p_t\le2q_{t+1}\le2B_0\sqrt{(1+\log2)/(t+1)}$. Petojevi\'c and Tamura state a bound of the same form~\cite[Theorem~13.19]{PT}, with a matching lower bound of order $t^{-1/2}$~\cite[Theorem~13.49]{PT}. These bounds, like ours, count simultaneous steps of the shortcut map $T$. Said Duran and Gao count steps of the ordinary map $n\mapsto n/2$, $n\mapsto3n+1$. A shortcut horizon $h$ corresponds to an ordinary time at most $2h$~\cite[Lemma~2.2]{LeenSync}. Item 3 has a second, self-contained proof: Corollary~\ref{cor:selfcontained} in Section~\ref{sec:one}.
 \end{proof}
 
 \begin{remark}
-These are preprints. We use only the bound of item 3, in the clock of the shortcut map, for the consecutive pair. Leen also shows~\cite[Theorem~7.3]{LeenRates} that, from every state $(s,D)\ne(0,0)$ with $s\ge0$ and $D\in\Z[\tfrac13]$, absorption is almost sure and $\sqrt t\,\P_{s,D}(\tau>t)$ converges to a positive constant. The author obtained independently, after these preprints and without knowledge of them, a different proof that the pair $(y,3y+2)$ is absorbed almost surely, through a martingale counting the steps that a cylinder still determines. It is not reproduced here.
+These are preprints, and Corollary~\ref{cor:selfcontained} below gives item 3 independently of them. We use only the bound of item 3, in the clock of the shortcut map, for the consecutive pair. Leen also shows~\cite[Theorem~7.3]{LeenRates} that, from every state $(s,D)\ne(0,0)$ with $s\ge0$ and $D\in\Z[\tfrac13]$, absorption is almost sure and $\sqrt t\,\P_{s,D}(\tau>t)$ converges to a positive constant. The author obtained independently, after these preprints and without knowledge of them, a different proof that the pair $(y,3y+2)$ is absorbed almost surely, through a martingale counting the steps that a cylinder still determines. It is not reproduced here.
 \end{remark}
 
 If $X$ and $X'$ are positive integers with $T^a(X')=y$ and $T^b(X)=3y+2$, and $\tau(y)=t<\infty$, then $T^{a+t}(X')=T^{b+t}(X)$, so the orbits of $X$ and $X'$ merge.
@@ -139,7 +159,7 @@ If $3^{n-1}c\equiv3\pmod4$, then $y_n\equiv2\pmod4$ and the process is absorbed 
 \end{remark}
 
 \begin{remark}[Size of the constants]\label{rem:const}
-An exhaustive enumeration of the classes modulo $2^t$ gives $p_4=9/16$, $p_8=1/2$, $p_{12}\approx0.4734$ and $p_{16}\approx0.4568$. The bound $5Np_W$ is smaller than $N$ only if $p_W<1/5$. If $p_t\sqrt t$ stays above its value $1.82$ at $t=16$, this requires $W>81$, hence $N>2^{81}$. Theorem~A, Theorem~B and Proposition~\ref{prop:lacunary} are thus asymptotic statements. The horizon $\lfloor\log_2N\rfloor$ is imposed by the method: $N$ exponents control the classes of the base only modulo about $2^{\log_2N}$.
+An exhaustive enumeration of the classes modulo $2^t$ gives $p_4=9/16$, $p_8=1/2$, $p_{12}\approx0.4734$ and $p_{16}\approx0.4568$. The bound $5Np_W$ is smaller than $N$ only if $p_W<1/5$. If $p_t\sqrt t$ stayed above its value $1.82$ at $t=16$, the bound would become informative only for $W>81$, that is $N>2^{81}$. This extrapolation is not proved. It indicates that Theorem~A, Theorem~B and Proposition~\ref{prop:lacunary} are asymptotic statements. In the ranges tested in Section~\ref{sec:limits}, the raw numerical bound $5Np_W$ is uninformative. The certification mechanism is informative, since half of the exponents merge in two steps (Remark~\ref{rem:half}). The horizon $\lfloor\log_2N\rfloor$ is imposed by the method: $N$ exponents control the classes of the base only modulo about $2^{\log_2N}$.
 \end{remark}
 
 \section{The family $2\cdot8^k-5$}
@@ -200,13 +220,345 @@ Lemma~\ref{lem:transfer} fixes $j=\nu_2(k)$ and lets the odd part vary, while Pr
 
 In both families, the number follows a negative cycle of the map for a long time: the fixed point $-1$ of $T$ for $2^nc-1$, the cycle $\{-5,-7\}$ of $\T$ and then $-1$ for $M_k$. Along such a run, the number has the form (cycle point)${}+2^a3^bq$, and each step trades a power of $2$ for a power of $3$. Comparing two members of a family at the end of their runs produces the affine relation $Y=3X+2$, that is, the state $(1,2)$ of the pair process. The control of the classes of the base modulo $2^W$ then comes from the arithmetic of the powers of $3$: directly for $2^nc-1$, through lifting the exponent for $M_k$. We do not know which other families, for instance those along the cycle of $-17$, lead to a state $(s,D)$ with $D\in\Z[\tfrac13]$ and a base with controlled classes.
 
+\section{Many witnesses: the Mersenne trunk}\label{sec:trunk}
+
+Let $X$ be Haar-distributed on $\Z_2$ and put
+\[
+Y=X-5,\qquad P_s=3^sX-1\quad(s\in\Z).
+\]
+Note $P_0=Y+4$ and $P_{s+1}=3P_s+2$. The \emph{level} of $P_s$ relative to $Y$ at time $n$ is
+\[
+\sigma_s(n)=s+o_n(P_s)-o_n(Y).
+\]
+We say that $Y$ is \emph{absorbed} by $P_s$ at time $n$ if $T^n(Y)=T^n(P_s)$ and $\sigma_s(n)=0$. Absorption persists: afterwards both orbits coincide and their odd counts increase together. Let $H_s$ be the absorption time by $P_s$, $A_R=\min_{|s|\le R}H_s$ and $A=\inf_{s\in\Z}H_s$.
+
+
+\begin{lemma}[Trains]\label{lem:trains}
+For even $k\ge0$ and $s\ge-2k$: $T^{3k}(M_k)=2\cdot9^k-5$ with $o_{3k}(M_k)=2k$, and $T^{2k+s}(2^{2k+1+s}-1)=2\cdot3^{2k+s}-1$ with $o_{2k+s}(2^{2k+1+s}-1)=2k+s$.
+\end{lemma}
+
+\begin{proof}
+For the second identity, $T(2^{j+1}c-1)=3\cdot2^{j}c-1$, so $T^{i}(2^{E}-1)=3^i2^{E-i}-1$ for $i<E$, each step odd. For the first, $3(2c\,8^{j}-5)+1=2(3c\,8^j-7)$ and $3(3c\,8^j-7)+1=4(2\cdot 9c\,8^{j-1}-5)$ for $j\ge1$: since $3c\,8^j-7$ is odd, two odd steps followed by an even step map $2c\,8^j-5$ to $2\cdot9c\,8^{j-1}-5$, as in item~1 of Theorem~\ref{thm:trains}. Apply this $k$ times with $c=1$.
+\end{proof}
+
+With $X=2\cdot9^k$, Lemma~\ref{lem:trains} reads $T^{3k}(M_k)=X-5=Y$ and $T^{2k+s}(2^{2k+1+s}-1)=3^sX-1=P_s$, with odd counts $2k$ and $2k+s$. Absorption of $Y$ by $P_s$ at time $t$ is the merger displayed in Theorem~D, at equal accelerated rank $2k+o_t(Y)=2k+s+o_t(P_s)$.
+
+\begin{remark}[Consecutive odd numbers]
+For even $k$, $9^{k+1}=1+8v$ with $v$ odd, and four further steps give $T^4(Y_k)=v-2$ and $T^4(P_0)=v$ at level $0$. The first Mersenne witness thus reduces to the coalescence of two consecutive odd numbers.
+\end{remark}
+
+\section{One trunk point}\label{sec:one}
+
+For $n\ge0$ let $\F_n$ be generated by $X\bmod 2^n$. For a word $w=e_1\cdots e_n\in\{0,1\}^n$ put $f_0(z)=z/2$, $f_1(z)=(3z+1)/2$ on $\Q$ and $f_w=f_{e_n}\circ\cdots\circ f_{e_1}$. Then $f_w(z)=3^{|w|_1}2^{-n}z+f_w(0)$, $|w|_1$ the number of ones, and $T^n(x)=f_w(x)$ when $w$ is the parity word of $x$. Recall that the parity word of length $n$ of $x\in\Z_2$ determines $x\bmod 2^n$, and conversely~\cite{Terras}.
+
+\begin{lemma}[Fresh bits]\label{lem:fresh}
+Let $Z\in\{Y\}\cup\{P_s:s\in\Z\}$ and $\lambda_Y=1$, $\lambda_{P_s}=3^s$. On an atom $\{X\equiv r\bmod 2^n\}$ write $X=r+2^nu$. Then $o_n(Z)$ is constant on the atom and
+\[
+T^n(Z)=c_Z+\lambda_Z3^{o_n(Z)}u,\qquad c_Z\in\Z_2 ,
+\]
+and $u$ is Haar-distributed and independent of $\F_n$. Hence:
+\begin{enumerate}
+\item the next parity of each $T^n(Z)$ is a fair bit given $\F_n$;
+\item $I_s(n)=\mathbf 1\{T^n(P_s)\not\equiv T^n(Y)\bmod 2\}$ is $\F_n$-measurable;
+\item with $\varepsilon_n=1-2\,(T^n(Y)\bmod 2)$, one has $\P(\varepsilon_n=1\mid\F_n)=\tfrac12$ and $\sigma_s(n+1)-\sigma_s(n)=\varepsilon_nI_s(n)$;
+\item writing $T^n(Z)=\lambda_Z3^{o_n(Z)}2^{-n}X+B_Z(n)$, one has $B_Y(n)=f_w(-5)$, $B_{P_s}(n)=f_v(-1)$ for the parity words $w,v$, and $B_Z(n+1)=f_e(B_Z(n))$ where $e$ is the parity of $T^n(Z)$. If $\sigma_s(n)=0$, then $D_s(n):=T^n(P_s)-T^n(Y)=B_{P_s}(n)-B_Y(n)\in\Z$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+$\lambda_ZX\bmod 2^n$ depends only on $r$, so the parity word $w$ of $Z$ is constant on the atom. With $b_Y=-5$ and $b_{P_s}=-1$, so that $Z=\lambda_ZX+b_Z$, we get $T^n(Z)=f_w(\lambda_Zr+b_Z+\lambda_Z2^nu)=f_w(\lambda_Zr+b_Z)+\lambda_Z3^{|w|_1}u$; the constant $c_Z=f_w(\lambda_Zr+b_Z)$ is the value at $u=0$, a $2$-adic integer. Since the slopes are units, the parity of each $T^n(Z)$ is that of $c_Z+u$, which gives (1) and (2). For (3), $\sigma_s(n+1)-\sigma_s(n)$ is the parity of $T^nP_s$ minus that of $T^nY$. For (4), $Y=X-5$ and $P_s=3^sX-1$ give the constant terms; at level $0$ the slopes $3^{o_n(Y)}$ and $3^{s+o_n(P_s)}$ coincide, so $D_s(n)$ is a dyadic rational and a $2$-adic integer.
+\end{proof}
+
+\begin{lemma}[Active clock]\label{lem:clock}
+Let $Z,Z'\in\{Y\}\cup\{P_s:s\in\Z\}$ and let $\sigma$ be the level of $Z'$ relative to $Z$. On an atom of $\F_{n_0}$ with $\sigma(n_0)\ne0$, the next move of $\sigma$ occurs almost surely, after a number of steps of conditional mean at most $2+v_2(3^{|\sigma(n_0)|}-1)$, and its sign is a fair bit given the past. Until $\sigma$ reaches $0$, its successive moves form a simple symmetric random walk. In particular, for every $h\ge1$, the probability given $\F_{n_0}$ that $\sigma$ does not vanish during $[n_0,n_0+h]$ is at least $c/\sqrt h$, with an absolute $c>0$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:fresh}, whether $\sigma$ moves at step $n$ is $\F_n$-measurable, and the sign of the move is the parity of $T^n(Z)$, a fair bit given $\F_n$. The difference of the two current values is $\delta+\beta(3^{\sigma}-1)u$ with $\beta$ a unit and $u$ Haar given $\F_n$. No move during $j$ steps means equal parity words of length $j$, a congruence modulo $2^j$ of conditional probability at most $\min(1,2^{e-j})$, $e=v_2(3^{|\sigma|}-1)$. Summing over $j$ gives the mean. The signs at the successive move times are thus independent fair bits. A simple symmetric walk started at a nonzero integer avoids $0$ during its first $h$ moves with probability at least $c/\sqrt h$, and there is at most one move per step.
+\end{proof}
+
+Fix $p\in(0,1)$ and $\rho_q=(1+3^q)/2^{q+1}$, which is $<1$ for $0<q<1$. Since $|f_e(z)|^p\le |z/2|^p$ or $|3z/2|^p+2^{-p}$, fair letters give $\E|f_W(z)|^p\le\rho_p^j|z|^p+C_p$ for words $W$ of length $j$ whose letters are fair given the past. In particular $\sup_n\E|B_Z(n)|^p<\infty$, uniformly in $Z$.
+
+\begin{lemma}[First contact]\label{lem:contact}
+There is $C$ such that, for every $n_0$, $s$, and every atom of $\F_{n_0}$ on which $\sigma:=\sigma_s(n_0)\ne0$, the time $T_0=\inf\{n\ge n_0:\sigma_s(n)=0\}$ satisfies
+\[
+\P(T_0-n_0>t\mid\F_{n_0})\le C|\sigma|/\sqrt t\qquad(t\ge1).
+\]
+\end{lemma}
+
+\begin{proof}
+If $|\sigma|\ge\lceil\sqrt t\rceil$ the bound holds with $C\ge1$; assume $|\sigma|<\lceil\sqrt t\rceil$. By Lemma~\ref{lem:clock}, the moves of the level form a simple symmetric walk. At level $\sigma\ne0$ the slopes of $T^nP_s$ and $T^nY$ in $u$ have ratio $3^{\sigma}$, so their difference is $\delta+\beta(3^{\sigma}-1)u$ with $\beta$ a unit. Staying inactive for $h$ steps means $T^nP_s\equiv T^nY\bmod 2^h$, an event of conditional probability at most $2^{e-h}$, $e=v_2(3^{|\sigma|}-1)\le 2+v_2(|\sigma|)$. Hence the waiting time at level $a$, inactive steps plus the active one, has conditional mean at most $c(a)=5+v_2(a)$. Stop the embedded walk at $0$ or $L>|\sigma|$. Its Green function is at most $2|\sigma|$ at every level, so the expected physical time before exit is at most $2|\sigma|\sum_{a<L}c(a)\le12|\sigma|L$, using $\sum_{a<L}v_2(a)\le L$. Exit at $L$ has probability $|\sigma|/L$. With $L=\lceil\sqrt t\rceil$ and Markov's inequality, $\P(T_0-n_0>t)\le|\sigma|/L+12|\sigma|L/t\le C|\sigma|/\sqrt t$.
+\end{proof}
+
+\begin{lemma}[Constant terms at the first contact]\label{lem:offset}
+Let $q_0=1/8$. For $0<q\le q_0$ there is $C_q$ such that, in the setting of Lemma~\ref{lem:contact} with $a=|\sigma|$, for $Z\in\{Y,P_s\}$,
+\[
+\E\bigl[|B_Z(T_0)|^q\bigm|\F_{n_0}\bigr]\le\rho_q^{a}|B_Z(n_0)|^q+C_q,
+\]
+hence
+\[
+\E\bigl[|D_s(T_0)|^q\bigm|\F_{n_0}\bigr]\le\rho_q^{a}\bigl(|B_Y(n_0)|^q+|B_{P_s}(n_0)|^q\bigr)+2C_q.
+\]
+\end{lemma}
+
+\begin{proof}
+Split $[n_0,T_0]$ into the passages from absolute level $h$ to $h-1$, $h=a,\dots,1$. Over a passage of length $\tau\ge1$, $B_Z$ becomes $L_\tau B_Z+F_\tau$ with $L_j=3^{o}/2^j$ and $F_j=f_{w_j}(0)$, where $w_j$ is the parity word of $T^{\cdot}(Z)$ along the passage. By Lemma~\ref{lem:fresh}(1), $L_j^q\rho_q^{-j}$ is a positive martingale, so optional stopping and Fatou give $\E[L_\tau^q]\le\rho_q$. For $F_\tau$: $\E|F_j|^{3/4}\le C$ for all $j$, and $\P(\tau>m)\le Ch/\sqrt m$ by Lemma~\ref{lem:contact} (the walk must pass $h-1$ before $0$). Thus $\P(|F_\tau|>x)\le Ch/\sqrt m+Cmx^{-3/4}\le C(1+h)x^{-3/16}$ with $m=\lceil x^{3/8}\rceil$, and $\E|F_\tau|^q\le C_q(1+h)$ for $q\le q_0<3/16$. Since $|L_\tau B+F_\tau|^q\le L_\tau^q|B|^q+|F_\tau|^q$, one passage gives $\E|B'|^q\le\rho_q|B|^q+C_q(1+h)$, and iterating from $h=a$ down to $h=1$ gives the first bound with constant $C_q\sum_{h\ge1}\rho_q^{h-1}(1+h)$. The second follows from $D_s(T_0)=B_{P_s}(T_0)-B_Y(T_0)$.
+\end{proof}
+
+\begin{lemma}[Absorbing prefixes]\label{lem:prefix}
+If $\sigma_s(n)=0$ and $D_s(n)=d\ne0$, there is a parity word of length $\ell\le 12\log_2(2+|d|)$ for $T^n(Y)$ whose realisation implies absorption of $Y$ by $P_s$ at time $n+\ell$. It has conditional probability $2^{-\ell}$.
+\end{lemma}
+
+\begin{proof}
+At level $0$ the two points are $z$ and $z+d$, and their parities determine each other. If $d$ is even, an even step for $z$ gives $(z/2,z/2+d/2)$. If $d\equiv3\bmod4$, $d>0$, the words $01$ for $z$ and $10$ for $z+d$ (compatible: $z\equiv2\bmod4$) give offset $(3d-1)/4$. If $d\equiv1\bmod4$, $d>1$, the words $10$ and $01$ ($z\equiv1\bmod4$) give $(3d+1)/4$. If $d=1$, $z\equiv4\bmod8$ gives the words $001$ and $100$ and equal values. Each block has the same number of odd steps on both sides, so the level returns to $0$ at the end of each block. For $d<0$, exchange the roles. One step halves $|d|$, two steps multiply it by at most $7/8$ when $|d|\ge2$, and the last block has length $3$; so $\ell\le3+2\log_{8/7}|d|\le12\log_2(2+|d|)$. The word is a cylinder condition on $u$, of measure $2^{-\ell}$.
+\end{proof}
+
+\begin{lemma}[Survival from a contact]\label{lem:survival}
+For $0<q\le q_0$ there is $C_q$ such that, if $\sigma_s(n_0)=0$ on an atom of $\F_{n_0}$,
+\[
+\P(H_s-n_0>t\mid\F_{n_0})\le C_q\bigl(1+|B_Y(n_0)|^q+|B_{P_s}(n_0)|^q\bigr)/\sqrt t\qquad(t\ge1).
+\]
+In particular $\P(H_0>t)\le C/\sqrt t$, and $\P(H_0>t)\ge c/\sqrt t$.
+\end{lemma}
+
+\begin{proof}
+Let $V=|B_Y|^q+|B_{P_s}|^q$. Run \emph{tours}: from a time of level $0$, make $m_0$ steps, then wait for the next time of level $0$. During the $m_0$ steps, $\E V\le\rho_q^{m_0}V+C$; then Lemma~\ref{lem:offset} gives, at the next contact, $\E[V']\le\rho_q^{m_0}V+C'$, with $C'$ independent of $m_0$. Choose $R$ with $C'\le R/4$ and then $m_0$ with $\rho_q^{m_0}\le1/4$ and $m_0\ge 12\log_2(2+(2R)^{1/q})$. Let $V_j$ be the value of $V$ at the start of tour $j$ and $\Phi_j=V_j+K_0$ while $Y$ is not absorbed, $\Phi_j=0$ afterwards. Absorption during a tour sets $\Phi$ to $0$, so $\E[\Phi_{j+1}\mid\text{start}]\le\rho_q^{m_0}V_j+C'+K_0\,\P(\text{alive})$. If $V_j>R$, this is at most $V_j/4+R/4+K_0\le\Phi_j-R/2\le\Phi_j-1$ for $R\ge2$. If $V_j\le R$, then $|d|^q\le V_j\le R$, Lemma~\ref{lem:prefix} gives absorption within the $m_0$ steps with probability at least $\delta=2^{-m_0}$, and the bound is at most $R/2+K_0(1-\delta)\le\Phi_j-1$ once $K_0\delta\ge R/2+1$. So $\Phi_j+j$ is a nonnegative supermartingale until absorption, and the expected number of tours before absorption is at most $\Phi_0=V+K_0\le C(1+V)$. Each tour has truncated length $\E[\min(\text{length},t)\mid\text{start}]\le m_0+Cm_0\sqrt t$ by Lemma~\ref{lem:contact}, since the level is at most $m_0$ after $m_0$ steps. Summing, over the tours started before $H_s$, the conditional expectations of their truncated lengths given their starting times, each at most $m_0+Cm_0\sqrt t$, and using the bound $C(1+V)$ on the expected number of tours, we get $\E[\min(H_s-n_0,t)]\le C(1+V)\sqrt t$. No independence between tours is needed, and $t\,\P(H_s-n_0>t)\le\E[\min(H_s-n_0,t)]$.
+For $H_0$, $\sigma_0(0)=0$, $B_Y(0)=-5$ and $B_{P_0}(0)=-1$. For the lower bound: on $X\equiv 1\bmod 4$ (probability $1/4$), $Y$ and $P_0$ make two even steps, $D_0(2)=1$, and the next step is active, so the level is nonzero at time $3$ with probability $1/2$. Lemma~\ref{lem:clock} then gives no absorption during the next $t$ steps with probability at least $c/\sqrt t$.
+\end{proof}
+
+\begin{corollary}[Item 3 of Theorem~\ref{thm:pair} without the preprints]\label{cor:selfcontained}
+For every $t\ge1$, $p_t\le8\,\P(H_0>t+3)\le C\,t^{-1/2}$.
+\end{corollary}
+
+\begin{proof}
+On $\{X\equiv1\bmod4\}$, of probability $1/4$, the points $Y=X-5$ and $P_0=X-1$ make two even steps, and $(T^2(Y),T^2(P_0))=(Z,Z+1)$ with $Z=(X-5)/4$, at level $0$ and not absorbed. Given this event, $Z$ is Haar-distributed, and $\{H_0>t+2\}$ is the event that the pair process started from the consecutive pair $(Z,Z+1)$, that is from the state $(0,1)$, is not absorbed within $t$ steps. With $q_t$ as in the proof of Theorem~\ref{thm:pair}, $\P(H_0>t+2)\ge q_t/4$. With $q_{t+1}\ge p_t/2$, this gives $p_t\le8\,\P(H_0>t+3)$. Lemma~\ref{lem:survival} concludes. Its proof, and those of Lemmas~\ref{lem:fresh}--\ref{lem:prefix}, do not use Theorem~\ref{thm:pair}.
+\end{proof}
+
+\begin{proposition}[The order of Theorems A and B is sharp]\label{prop:sharpAB}
+There are absolute constants $c_1>0$ and $N_0$ such that, for every odd $c$ and every $N\ge N_0$, at least $c_1N/\sqrt{\log N}$ exponents $n\in[2,N]$ satisfy $\tau(3^{n-1}c-1)>\lfloor\log_2N\rfloor$, and, for every $K\ge N_0$, at least $c_1K/\sqrt{\log K}$ even $k\le K$ satisfy $\tau(x_k)>\lfloor\log_2K\rfloor$.
+\end{proposition}
+
+\begin{proof}
+The pair process started at $(1,2)$ with a Haar base $y$ is the pair $(P_0,P_1)$ of the trunk with $X=y+1$, so Lemma~\ref{lem:clock} applies to it. Let $W=\lfloor\log_2N\rfloor$. As $n$ varies, $y_n=3^{n-1}c-1$ meets the two classes $c-1$ and $3c-1$ modulo $8$, and one of them, say $\rho$, is $0$ modulo $4$. For $y\equiv\rho\bmod8$ the process runs $(1,2)\to(1,1)\to(2,2)$, and the third step keeps the level $2$ since the offset is even. By Lemma~\ref{lem:clock} applied at time $3$, $\P(\tau>W\mid y\equiv\rho\bmod8)\ge c/\sqrt W$. The event $\{\tau>W\}$ is a union of classes modulo $2^W$, so at least $c\,2^{W-3}/\sqrt W$ classes modulo $2^W$ inside $\rho+8\Z_2$ satisfy it. By Lemma~\ref{lem:three}, each block of $2^{W-2}$ consecutive exponents visits each of these classes once, and $[2,N]$ contains at least $N/2^{W-1}$ complete blocks. This gives at least $c\,N/(4\sqrt W)$ exponents.
+
+For $M_k$, keep $k=2r$ with $r$ odd. By Lemma~\ref{lem:transfer} with $j=1$, as $r$ runs over the odd residues modulo $2^{W-1}$, $x_{2r}$ runs once over the classes of $1+4\Z_2$ modulo $2^W$, now with $W=\lfloor\log_2K\rfloor$. For $x\equiv1\bmod4$ the process runs $(1,2)\to(1,2)\to(1,1)$, so the level is $1$ at time $2$, and Lemma~\ref{lem:clock} gives at least $c\,2^{W-2}/\sqrt W$ classes with $\tau>W$. The odd $r\le K/2$ contain at least $K/2^{W+1}$ complete periods, hence at least $c\,K/(8\sqrt W)$ such $k$.
+\end{proof}
+
+These lower bounds concern absorption before the horizon. The merger of the orbits may happen much later. The logarithmic horizon thus has a cost of order $1/\sqrt{\log N}$.
+
+\section{Two trunk points on opposite sides}
+
+\begin{lemma}[Quadrant bound]\label{lem:quadrant}
+There is $C$ such that the following holds. Let $s_-<s_+$ and, on an atom of $\F_{n_0}$, let $x=-\sigma_{s_-}(n_0)>0$ and $y=\sigma_{s_+}(n_0)>0$. Let $\tau$ be the first $n\ge n_0$ with $\sigma_{s_-}(n)=0$ or $\sigma_{s_+}(n)=0$, and $G_-=-\sigma_{s_-}$, $G_+=\sigma_{s_+}$. Then
+\[
+\P(\tau-n_0>u\mid\F_{n_0})\le C\,xy/u\qquad(u\ge1).
+\]
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:fresh}(3), $\Delta G_-=-\varepsilon I_{s_-}$ and $\Delta G_+=\varepsilon I_{s_+}$, so $\E[\Delta(G_-G_+)\mid\F_n]=-I_{s_-}I_{s_+}\le0$: the stopped product is a positive supermartingale and $\E[G_-G_+(n);\tau>n]\le xy$. Let $h(u)=\P(\tau-n_0>u\mid\F_{n_0})$ and $v=\lfloor u/2\rfloor$. Survival after $n_0+v$ requires the point with the smaller gap to make no contact in $u-v\ge u/2$ steps, so by Lemma~\ref{lem:contact} and Cauchy--Schwarz,
+\[
+h(u)\le\frac{C\sqrt2}{\sqrt u}\,\E\bigl[\min(G_-,G_+)(n_0+v);\tau>n_0+v\bigr]\le\frac{C\sqrt2}{\sqrt u}\sqrt{xy\,h(v)} .
+\]
+Take $C_1\ge6C^2$. For $u\le C_1xy$ the bound $h(u)\le C_1xy/u$ is trivial. Let $u>C_1xy$, so $u\ge2$ and $v\ge u/3$. If $v>C_1xy$ and $h(v)\le C_1xy/v$, the inequality gives $h(u)\le C\sqrt{6C_1}\,xy/u\le C_1xy/u$. If $v\le C_1xy$, then $u\le 3C_1xy$, and $h(v)\le1$ gives $h(u)\le C\sqrt{2xy/u}\le C_1xy/u$, since $u\le 3C_1xy\le C_1^2xy/(2C^2)$. Induction on $u$ concludes.
+\end{proof}
+
+
+\section{A first-moment budget for the quadrant}\label{sec:budget}
+
+In this section $s_-<0<s_+$ are fixed, as are $n_0$ and an atom of $\F_{n_0}$ with $x=-\sigma_{s_-}(n_0)>0$ and $y=\sigma_{s_+}(n_0)>0$. We write $G_-=-\sigma_{s_-}$, $G_+=\sigma_{s_+}$, $G_0=G_-+G_+=\sigma_{s_+}-\sigma_{s_-}$, and $\tau$ for the first $n\ge n_0$ with $G_-(n)=0$ or $G_+(n)=0$. Let $J(n)=I_{s_-}(n)I_{s_+}(n)$: the two witnesses have the same parity at time $n$, and $Y$ the other one. By Lemma~\ref{lem:fresh}(3), $\Delta G_-\,\Delta G_+=-J$, so
+\begin{equation}\label{eq:product}
+\E\Bigl[\sum_{n_0\le n<U}J(n)\Bigm|\F_{n_0}\Bigr]=xy-\E[G_-G_+(U)\mid\F_{n_0}]\le xy
+\end{equation}
+for every bounded stopping time $U\le\tau$.
+
+\subsection*{Parity correlations}
+For $h\ge2$ put $N=2^{h+1}$ and $e_h(z)=(-1)^{T^h(z)}$, which depends only on $z\bmod N$. For $k\in\Z$ let
+\[
+m_h(k)=\max_{b\in\Z/N\Z}\Bigl|\frac1N\sum_{z\in\Z/N\Z}e_h(z)\,e_h(3^kz+b)\Bigr| .
+\]
+Since $3$ has order $M=2^{h-1}$ modulo $N$, $m_h$ is $M$-periodic. The substitution $z\mapsto 3^{-k}(z-b)$ shows $m_h(-k)=m_h(k)$.
+
+\begin{lemma}\label{lem:corr}
+For $n_0\le n<\tau$,
+\[
+4\,\P\bigl(J(n+h)=1\bigm|\F_n\bigr)\ge1-m_h(G_-(n))-m_h(G_+(n))-m_h(G_0(n)).
+\]
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:fresh}, $U=T^n(Y)$ is Haar-distributed given $\F_n$, and $T^n(P_s)=3^{\sigma_s(n)}(U-c_Y)+c_{P_s}$, an affine function of $U$ with slope $3^{\sigma_s(n)}$; likewise $T^n(P_{s_+})$ is affine in $T^n(P_{s_-})$ with slope $3^{G_0(n)}$. Let $e_-,e_Y,e_+\in\{\pm1\}$ encode the parities of the three points at time $n+h$, that is the values of $e_h$ at their positions at time $n$. Then $4\,\mathbf 1\{J(n+h)=1\}=1-e_-e_Y-e_Ye_++e_-e_+$, and each conditional correlation is at most $m_h$ of the corresponding slope exponent in absolute value.
+\end{proof}
+
+The point is not a negative mean correlation. Levels where $m_h$ is large are allowed, but each counts with the weight $w_k$, which bounds the mean length of a sojourn there (Lemma~\ref{lem:sojourn} below). The certificate asks that the inequality stays favourable after this weighting.
+
+\begin{lemma}[Certificate]\label{lem:certificate}
+Let $h=8$, so $N=512$ and $M=128$, and put $w_0=5+\log_2M=12$, $w_k=3$ for odd $k$, $w_k=4+v_2(k)$ for even $k\neq0$, $0\le k<M$. Then
+\[
+\sum_{k=0}^{M-1}\Bigl[w_k\bigl(m_8(k)-\tfrac13\bigr)_+-\bigl(\tfrac13-m_8(k)\bigr)_+\Bigr]=-\frac{749}{128}<0 .
+\]
+Also, $m_8(k)\le1/3$ for $k\not\equiv0,\pm1,64\pm1\pmod{128}$, while $m_8(0)=1$, $m_8(\pm1)=15/32$ and $m_8(64\pm1)=17/32$.
+\end{lemma}
+
+\begin{proof}
+With $a_k=512\,m_8(k)=\max_b\bigl|\sum_{z<512}e_8(z)e_8((3^kz+b)\bmod512)\bigr|$, an integer, the identity is equivalent to the integer identity
+\[
+\sum_{k=0}^{127}\Bigl[w_k(3a_k-512)_+-(512-3a_k)_+\Bigr]=-8988 .
+\]
+Appendix~\ref{app:certificate} gives the integers $a_k$ and the computation. They were obtained in exact integer arithmetic (script \texttt{certificat\_C.py}) and confirmed independently by products of polynomials over the prime field $\mathbb F_p$, $p=998244353$.
+\end{proof}
+
+\subsection*{Sojourns and local times}
+Let $S$ be one of $G_-,G_+,G_0$. By Lemma~\ref{lem:fresh}(3), $S$ moves by $\pm1$, the move at time $n$ is $\F_n$-measurable as an event and its sign is a fair bit given $\F_n$. Before $\tau$, $S\ge1$.
+
+\begin{lemma}\label{lem:sojourn}
+If $S(n)=k\ge1$ on an atom of $\F_n$, the number $L$ of steps up to and including the next move of $S$ satisfies $\E[L\mid\F_n]\le w(k):=2+v_2(3^k-1)$, that is $3$ for odd $k$ and $4+v_2(k)$ for even $k$.
+\end{lemma}
+
+\begin{proof}
+The two points defining $S$ have slopes in ratio $3^{\pm k}$, so their difference at time $n$ is $\delta+\beta(3^{k}-1)u$ with $\beta$ a unit and $u$ Haar given $\F_n$. No move during $j$ steps means equal parity words of length $j$, that is a congruence modulo $2^j$, of conditional probability at most $\min(1,2^{e-j})$ with $e=v_2(3^k-1)$. Summing over $j\ge0$ gives $e+2$. Finally $v_2(3^k-1)=1$ for odd $k$ and $2+v_2(k)$ for even $k$.
+\end{proof}
+
+\begin{lemma}\label{lem:local}
+Let $U=\tau\wedge n_1$ with $n_1>n_0$ deterministic, $s=S(n_0)$, and let $\ell(k)$ be the conditional expected number of moves of $S$ from level $k$ before $U$. Then $\ell(k)=\E[|S(U)-k|\mid\F_{n_0}]-|s-k|$; $\ell$ is nondecreasing on $[1,s]$ and nonincreasing on $[s,\infty)$, and $\ell(s)\le\E[U-n_0\mid\F_{n_0}]^{1/2}$.
+\end{lemma}
+
+\begin{proof}
+$|S-k|$ has martingale increments except at moves from $k$, where it increases by $1$; optional stopping at the bounded time $U$ gives the formula. The function $k\mapsto\E|S(U)-k|$ is convex with slopes in $[-1,1]$, which gives the monotonicity. Finally $\ell(s)=\E|S(U)-s|\le(\E(S(U)-s)^2)^{1/2}\le\E[U-n_0]^{1/2}$ by orthogonality of increments.
+\end{proof}
+
+\begin{proposition}[Budget]\label{prop:budget}
+There is $B$ such that $\E[\tau-n_0\mid\F_{n_0}]\le B\,xy$ on every atom of $\F_{n_0}$ with $x,y\ge1$.
+\end{proposition}
+
+\begin{proof}
+We fix the threshold, compare the time spent at each level with the number of moves from it, and sum over the three gaps. Let $h=8$, $m=m_8$, $M=128$, and take $\theta=5/16$. By Appendix~\ref{app:certificate}, $a_k\le156<160=512\theta$ outside the five exceptional indices, which stay above $512\theta$. Lowering the threshold from $1/3$ to $5/16$ raises the sum of Lemma~\ref{lem:certificate} by $(123+12+4\cdot3)/48=147/48$, to $-749/128+147/48=-357/128$. Hence $1-3\theta=1/16$ and
+\[
+\bar d:=\frac1M\Bigl[(5+\log_2M)(1-\theta)+\sum_{k=1}^{M-1}d(k)\Bigr]<0,\qquad d(k)=w(k)(m(k)-\theta)_+-(\theta-m(k))_+ .
+\]
+For $k\not\equiv0\bmod M$, $w(k)$ and $d(k)$ depend only on $k\bmod M$. For $k=Mj$, $w(k)=3+h+v_2(j)$ and $\sum_{j_1\le j\le j_2}v_2(j)=(j_2-j_1+1)+O(\log(2+j_2))$. Hence, for every interval $I\subset[1,\infty)$ containing $s$,
+\[
+\sum_{k\in I}d(k)\le\bar d\,|I|+C\log(2+s+|I|)\le C'\log(2+s).
+\]
+Let $U=\tau\wedge n_1$ and write $\E$ for $\E[\,\cdot\mid\F_{n_0}]$. Integrating over the level sets of $\ell$, which by Lemma~\ref{lem:local} are intervals containing $s$, gives $\sum_{k\ge1}\ell(k)d(k)\le C'\log(2+s)\,\E[U-n_0]^{1/2}$. Let $\Theta(k)$ be the expected time spent by $S$ at level $k$ before $U$. Each move from $k$ costs at least one step, so $\Theta(k)\ge\ell(k)$. For the upper bound, consider each entrance of $S$ into $k$ before $U$ (the start counts as one if $s=k$). Given the information available at the entrance, Lemma~\ref{lem:sojourn} bounds the mean length of the complete sojourn by $w(k)$, and the sojourn truncated at $U$ is shorter. On each trajectory, every sojourn at $k$ started before $U$ ends with a move counted in $\ell(k)$, except possibly the last one, interrupted at $U$ with $S(U)=k$. Summing over entrances and taking expectations gives $\Theta(k)\le w(k)\bigl(\ell(k)+\P(S(U)=k)\bigr)$. We never condition a sojourn on ending before $U$, which would bias its law. Writing $m=\theta+(m-\theta)_+-(\theta-m)_+$,
+\[
+\begin{aligned}\E\sum_{n_0\le n<U}m(S(n))&\le\theta\,\E[U-n_0]+\sum_{k\ge1}\ell(k)d(k)+\E\bigl[w(S(U))\mathbf 1\{S(U)\ge1\}\bigr]\\&\le\theta\,\E[U-n_0]+C\log(2+s)\bigl(1+\E[U-n_0]^{1/2}\bigr),\end{aligned}
+\]
+using $w(k)\le4+\log_2k$, Jensen and $\E S(U)=s$. Sum Lemma~\ref{lem:corr} over $n_0\le n<U$, use $\sum_{n_0\le n<U}J(n+h)\le h+\sum_{n_0\le n<U}J(n)$ and \eqref{eq:product}, and apply the last display to $G_-,G_+,G_0$ (with $s=x,y,x+y$):
+\[
+(1-3\theta)\,\E[U-n_0]\le4xy+4h+C\log(2+x+y)\bigl(1+\E[U-n_0]^{1/2}\bigr).
+\]
+Since $1-3\theta>0$ and $\log^2(2+x+y)\le Cxy$ for $x,y\ge1$, this gives $\E[U-n_0]\le Bxy$. Let $n_1\to\infty$.
+\end{proof}
+
+\begin{proposition}[Strict quadrant bound]\label{prop:strict}
+There are $\varepsilon_0>0$ and $C$ such that, on every atom of $\F_{n_0}$ with $x,y\ge1$,
+\[
+\P(\tau-n_0>u\mid\F_{n_0})\le C\,xy\,(x+y)^{2\varepsilon_0}\,u^{-1-\varepsilon_0}\qquad(u\ge1).
+\]
+One can take $\varepsilon_0=\frac14\log_2\frac{1+8B}{8B}$.
+\end{proposition}
+
+\begin{proof}
+We contract the residual mean at doubling radii, then bound the time spent inside a square. A finite mean alone does not give a tail $O(t^{-1-\varepsilon})$. What makes the argument work is that the budget is conditional and uniform: it holds at every restart. Let $V(n)=\E[\tau-n\mid\F_n]$ on $\{n<\tau\}$ and $V=0$ afterwards. By Proposition~\ref{prop:budget}, $V(n)\le BG_-G_+(n)$ at every $n$. Take $n_0=0$ for brevity and let $r=\max(x,y)$. Let $S$ be the first time at which $\tau$ occurs or $\max(G_-,G_+)=2r$, and $E$ the event that the second happens first. On $E$ one of the gaps has moved by at least $r$, so $r^2\P(E)\le\E(G_-(S)-x)^2+\E(G_+(S)-y)^2\le2\E[S]$, by orthogonality of increments bounded by $1$. On $E$, $V(S)\le4Br^2$, so $\E V(S)\le4Br^2\P(E)\le8B\,\E[S]$. Since $V(0)=\E[S]+\E V(S)$, we get $\E V(S)\le q\,V(0)$ with $q=8B/(1+8B)$.
+
+Iterating at the successive radii $2r,4r,\dots$, let $S_j$ be the first time at which $\tau$ occurs or $\max(G_-,G_+)=R:=2^jr$; then $\E V(S_j)\le q^jV(0)$. By Markov's inequality at $S_j$,
+\[
+\P(\tau>u,\ S_j\le u/2)\le 2q^jV(0)/u.
+\]
+Before $S_j$ the gaps lie in $[1,R]$, so the conditional expected remaining time is at most $BR^2$. Hence a block of $L=\lceil2BR^2\rceil$ steps is survived without leaving the square with conditional probability at most $1/2$. Using $\P(\tau>u/4)\le4V(0)/u$ and the blocks in $[u/4,u/2]$,
+\[
+\P(S_j>u/2)\le\frac{4V(0)}u\,2^{-\lfloor u/(4L)\rfloor}.
+\]
+For $u\ge r^2$ let $w=u/r^2$ and $j=\lfloor\frac14\log_2w\rfloor$; then $u/R^2\ge w^{1/2}$, $2^{-\lfloor u/(4L)\rfloor}\le C_Bw^{-\varepsilon_0}$ and $q^j\le q^{-1}w^{-\varepsilon_0}$. Adding the two bounds, $\P(\tau>u)\le C\,V(0)\,u^{-1}(r^2/u)^{\varepsilon_0}$, which is the claim since $V(0)\le Bxy$. For $u<r^2$ use $\P(\tau>u)\le V(0)/u$.
+\end{proof}
+
+\begin{remark}
+Conversely, the strict bound implies the budget (sum the bound $C\min(x,y)/\sqrt u$ of Lemma~\ref{lem:contact} up to $(x+y)^2$, then the strict bound). The two statements are equivalent. The heuristic value of the exponent is $3/2$. In the true kernel the two increments are driven, given $\F_n$, by the same fair sign and by two predictable indicators. In a comparison model where the three instantaneous parities are independent and fair, the increments of $(G_-,G_+)$ have correlation $-1/2$, the quadrant becomes a cone of angle $\pi/3$, and $xy(x+y)$ is the corresponding harmonic function.
+\end{remark}
+
+\section{Proof of Theorem~C}\label{sec:proof}
+
+Let $\nu=1+\varepsilon_0$ with $\varepsilon_0$ from Proposition~\ref{prop:strict}, $\beta=\frac12-\frac1{4\nu}<\frac12$, $R_t=\lceil t^{1/2}\rceil+1$ and $p(t)=\P(A_{R_t}>t)$. Since $R_t$ increases, $A_{R_t}\le A_{R_{t'}}$ for $t'\le t$.
+
+\begin{proposition}\label{prop:rec}
+For every $\varepsilon\in(0,1)$ there are $C_\varepsilon$ and $t_0$ such that, for $t\ge t_0$, $K=\lceil t^\beta\rceil$ and $m=\lfloor K^2/(\log t)^2\rfloor$,
+\[
+p(t)\le C_\varepsilon\,t^{-1/2}\,p(m)^{1-\varepsilon}+4\exp\bigl(-(\log t)^2/8\bigr).
+\]
+\end{proposition}
+
+\begin{proof}
+We split according to the time of the first contact of two witnesses at distance $K$. Let $K=\lceil t^\beta\rceil\le R_t$ and consider $P_{-K}$ and $P_K$. By Azuma's maximal inequality, the event $B$ that both levels stay within $K/2$ of their initial values up to time $m$ has $\P(B^c)\le4\exp(-K^2/(8m))\le4\exp(-(\log t)^2/8)$. On $B$ there is no contact before $m$, and the gaps at time $m$ lie in $[K/2,3K/2]$. Since $\{A_{R_t}>t\}\subset\{A_{R_m}>m\}\in\F_m$, it suffices to bound $\P(A_{R_t}>t\mid\F_m)$ on $B\cap\{A_{R_m}>m\}$. Let $\tau$ be the first contact of $P_{\pm K}$ after $m$; for $t\ge t_0$, $t/2-m\ge t/4$.
+
+\emph{No contact before $t/2$.} By Proposition~\ref{prop:strict}, $\P(\tau>t/2\mid\F_m)\le C(3K/2)^2(3K)^{2\varepsilon_0}(t/4)^{-\nu}\le C'K^{2\nu}t^{-\nu}\le C''t^{-1/2}$, since $K^{2\nu}\le(2t^\beta)^{2\nu}=4^\nu t^{\nu-1/2}$.
+
+\emph{Contact at $\tau\le t/2$.} The witness that touches first is selected by the trajectory, while Lemma~\ref{lem:offset} concerns a witness fixed in advance. So we treat both witnesses separately. For $i\in\{-,+\}$ let $T_i=\inf\{n\ge m:\sigma_{iK}(n)=0\}$; on $B$ both levels are nonzero at time $m$, and $\tau=\min(T_-,T_+)$. We keep the indicator of $B$ throughout. If $A_{R_t}>t$ and $\tau=T_i\le t/2$, then $H_{iK}-T_i>t/2$. Dropping the condition that $i$ realises the minimum and summing over $i$, Lemma~\ref{lem:survival} applied at the stopping time $T_i$ gives
+\[
+\begin{aligned}
+\P(A_{R_t}>t,\ \tau\le t/2\mid\F_m)&\le\sum_{i=\pm}\E\bigl[\mathbf 1\{T_i\le t/2\}\,\P(H_{iK}-T_i>t/2\mid\F_{T_i})\bigm|\F_m\bigr]\\
+&\le C_q\sqrt{2/t}\,\sum_{i=\pm}\E[V_i\mid\F_m],
+\end{aligned}
+\]
+with $V_i=1+|B_Y(T_i)|^q+|B_{P_{iK}}(T_i)|^q$. Fix $0<q\le\varepsilon q_0$. By H\"older's inequality and conditional Jensen,
+\[
+\E\bigl[\mathbf 1\{A_{R_m}>m\}\mathbf 1_B\,\E[V_i\mid\F_m]\bigr]\le p(m)^{1-\varepsilon}\,\bigl(\E[\mathbf 1_BV_i^{1/\varepsilon}]\bigr)^{\varepsilon},
+\]
+and $V_i^{1/\varepsilon}\le3^{1/\varepsilon}\bigl(1+|B_Y(T_i)|^{q/\varepsilon}+|B_{P_{iK}}(T_i)|^{q/\varepsilon}\bigr)$. Lemma~\ref{lem:offset}, applied on the atoms of $\F_m$ contained in $B$ to the fixed witness $P_{iK}$ from the deterministic time $m$ with exponent $q/\varepsilon\le q_0$, and the uniform bound on $\E|B_Z(m)|^{q/\varepsilon}$ give $\E[\mathbf 1_BV_i^{1/\varepsilon}]\le C_\varepsilon$, uniformly in $t$ and $K$. The contribution is thus at most $C_\varepsilon t^{-1/2}p(m)^{1-\varepsilon}$. No independence is used.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~C]
+Let $\nu_0=\nu$. By Lemma~\ref{lem:survival}, $p(t)\le Ct^{-1/2}$. If $p(t)\le C_at^{-a}$ for all $t\ge2$, Proposition~\ref{prop:rec} and $m\ge t^{1-1/(2\nu)}(\log t)^{-2}/2$ give $p(t)\le C_{a,\varepsilon}t^{-1/2-\kappa a}(\log t)^{2a}$ with $\kappa=(1-\varepsilon)\bigl(1-\frac1{2\nu}\bigr)<1$. Because of the logarithm, this gives $p(t)=O(t^{-a^{\prime}})$ for every $a^{\prime}<\frac12+\kappa a$, not necessarily for $a^{\prime}=\frac12+\kappa a$. Fix a target $a_*<\nu$. Choose $\varepsilon$ so that the fixed point $\frac1{2(1-\kappa)}$ of $a\mapsto\frac12+\kappa a$ exceeds $a_*$, and lose a small amount at each step: starting from $a=1/2$, finitely many steps reach $a_*$. Finally $A\le A_R$, and $A_R\le A_{R_t}$ for $R\ge R_t$. For $0<\gamma<\nu_0$, take $0<\eta<\nu_0-\gamma$ in $\E[A^\gamma]=\gamma\int_0^\infty u^{\gamma-1}\P(A>u)\,du<\infty$. The lower bound for $H_0$ is in Lemma~\ref{lem:survival}.
+\end{proof}
+
+
+\begin{proposition}[Finite sets of witnesses]\label{prop:finite}
+For every nonempty finite $F\subset\Z$, $A_F=\min_{s\in F}H_s$ satisfies $\P(A_F>t)\ge c_Ft^{-1/2}$ for $t\ge1$, with $c_F>0$, so $\E[A_F]=\infty$. The upper bound $\P(A_F>t)\le C_Ft^{-1/2}$ also holds. Thus $\P(A_F>t)\asymp_F t^{-1/2}$ for every nonempty finite $F$, while $\E[A]<\infty$.
+\end{proposition}
+
+\begin{proof}
+The upper bound uses one witness. The lower bound builds a prefix after which all witnesses of $F$ have merged among themselves, away from $Y$. For the upper bound, fix $s\in F$. If $s\ne0$, Lemma~\ref{lem:contact} gives $\P(T_0>t/2)\le C|s|/\sqrt t$ for the first contact $T_0$ of $P_s$. On $\{T_0\le t/2\}$, Lemma~\ref{lem:survival} at time $T_0$, with Lemma~\ref{lem:offset} for the constant terms, which start at $-5$ and $-1$, gives the bound $C_s/\sqrt t$. So $\P(A_F>t)\le\P(H_s>t)\le C_st^{-1/2}$. For the lower bound, let $a=\min F$, $d=\max F$, and consider the block $a\le s\le d$.
+
+\emph{Internal coalescence.} For $a\le s<d$, $P_s$ is Haar-distributed and $P_{s+1}=3P_s+2$, so by Theorem~\ref{thm:pair} (or Corollary~\ref{cor:selfcontained}) each neighbouring pair is absorbed almost surely, at zero relative level, and absorption persists. There are finitely many pairs, so there is a deterministic $b$ such that, with probability $\delta>0$, the whole block has a common value and a common level at time $b$. No independence is needed.
+
+\emph{Shift without early absorption.} Choose $\ell$ with $a+\ell>b$ and restrict to $\{X\equiv0\bmod2^{3\ell}\}$. During $3\ell$ steps the parity words are those of $X=0$: $Y$ runs along the cycle $-5,-7,-10$ of $T$ and every $P_s$ stays at $-1$. No absorption by $P_s$ occurs on this cylinder: at a time $n\le3\ell$ of level $0$ the slopes coincide, so the difference $T^n(P_s)-T^n(Y)$ equals its value at $X=0$, which is nonzero. Positivity of the levels at the end of the shift would not suffice.
+
+\emph{The block after regeneration.} Given this cylinder, $X'=3^{2\ell}X/2^{3\ell}$ is Haar-distributed, $T^{3\ell}(Y)=X'-5$ and $T^{3\ell}(P_s)=3^{s}U-1$ with $U=3^\ell X'$, also Haar-distributed. The block thus has the internal law of the first step, and coalesces within the next $b$ steps with probability at least $\delta$. During these steps no level relative to $Y$ reaches $0$: all start at $s+\ell\ge a+\ell>b$ and move by at most one per step.
+
+\emph{Survival of the common witness.} On this event all witnesses of $F$ have, at time $3\ell+b$, the same value and the same positive level relative to $Y$. By Lemma~\ref{lem:clock}, this level does not vanish during the next $t$ steps with probability at least $c/\sqrt t$. The prefix has probability at least $2^{-3\ell}\delta$, so $\P(A_F>3\ell+b+t)\ge2^{-3\ell}\delta c\,t^{-1/2}$.
+\end{proof}
+
+\section{Transfer to the family: proof of Theorem~D}\label{sec:transferD}
+
+Fix $t$ with $5\le t\le\lfloor\log_2K\rfloor$, so that $R=R_t\le t$. For $|s|\le R$, the event $\{H_s\le t\}$ depends only on $X\bmod 2^t$. Indeed, on an atom $\{X\equiv r\bmod2^t\}$ the parity words of length $t$ of $Y$ and $P_s$ are fixed, hence so are the levels $\sigma_s(n)$, $n\le t$; at a time of level $0$ the slopes of $T^n(P_s)$ and $T^n(Y)$ in the free variable coincide (Lemma~\ref{lem:fresh}), and equality of the values reduces to equality of the affine constants, which depend on $r$ only. So does $\{A_R\le t\}$. (Equality of two $2$-adic values is not, in general, decided by finite parity words; the level is what makes it so here.) This holds pointwise, for every $X\in\Z_2$, in particular for $X=2\cdot9^k$, $k$ even and $k\ge t/2$, where the points $P_s$, $|s|\le R\le t$, are the integers of Lemma~\ref{lem:trains}.
+
+For even $k$, $9^k=81^{k/2}$, and lifting the exponent gives $v_2(81^m-1)=4+v_2(m)$ for $m\ne0$; so $81$ has order $2^{t-5}$ modulo $2^{t-1}$ and its powers fill $1+16\Z$ modulo $2^{t-1}$. As $k/2$ runs over $2^{t-5}$ consecutive integers, $X=2\cdot 9^k$ runs once over each class of $2+32\Z$ modulo $2^t$. Since $\P(X\in2+32\Z_2)=1/32$, the proportion of these classes on which $A_R>t$ is at most $32\,p(t)$. Counting complete and incomplete periods, the number of even $k\le K$ with $A_R>t$ is at most $(K/2^{t-4}+1)\,2^{t-5}\cdot32\,p(t)\le 32K\,p(t)$ when $2^t\le K$. Take $t=\lfloor\log_2K\rfloor$, so that $R_t\le(\log_2 K)^{1/2}+2$, and apply Theorem~C; the even $k<\log_2K$ add at most $\log_2K$ exceptions. The finitely many $K<32$ only change the counting constant $C^{\prime}_\eta$. The conclusion on individual $k$ below uses $t\ge5$. For $k\ge t/2$ the witnesses satisfy $|s|\le R_t\le t\le2k$, so $2k+s\ge0$.
+
+For the other $k$, $Y_k$ is absorbed by some $P_s$, $|s|\le R$, at a time $t'\le t$. By Lemma~\ref{lem:trains} this is the displayed merger. Since $|s|\le R_t<t\le k$ for $t\ge5$ and $k\ge\log_2K$, we have $E=2k+1+s<3k+1$, so $2^E-1<M_k$. If $M_k$ were the least counterexample, $2^E-1$ would reach $1$, and so would $M_k$, whose orbit contains that of $2^E-1$ from the merger on. \qed
+
+
+\subsection*{Remarks on Theorems C and D}
+
+\begin{remark}[Numerics]\label{rem:numerics}
+With an exact simulation of the pair kernel by splitting (clones of survivors at times $100\cdot2^j$, $20\,000$ trajectories per level, trunk $|s|\le1000$, hence for $A_{1000}$ and not for $A$), the local exponent of $\P(A_{1000}>t)$ rises to about $1.78$ near $t\approx5\cdot10^3$ and then decreases steadily: $1.74$, $1.66$, $1.61$, $1.56$ on the dyadic intervals up to $[102\,400,204\,800]$, while the number of trunk clusters near $Y$ tends to $2$. The binomial standard error at each level is about $0.02$. It ignores the dependence between clones of the same survivor and is only indicative. These values support the value $3/2$ of the quadrant on the observed window. For the fixed radius $1000$, Proposition~\ref{prop:finite} gives the asymptotic exponent $1/2$, and the local exponents describe the observed window. For the quadrant itself, $\E[\tau]/(xy)$ stays between $3.5$ and $4.3$ for $x,y\in\{1,\dots,64\}$, balanced or not. The family itself was computed directly. For every even $k$ with $30\le k\le40\,000$, $M_k$ merges at equal rank, above $2^{64}$, with $N_k$, with a Mersenne number $2^E-1$ or with $2^E-3$, where $|E-2k-1|\le 32$ and $E<3k+1$. The Mersenne band alone fails only for $k=86$.
+\end{remark}
+
+\begin{remark}[Where the gain comes from]
+By Proposition~\ref{prop:finite}, a fixed set of witnesses gives no gain. The gain in Theorem~C comes from witnesses at distance $\asymp t^{\beta}$, $\beta<1/2$, recruited as $t$ grows.
+\end{remark}
+
+\begin{remark}[Open problems]
+(i) The exponent of $\P(A>t)$. An upper bound $O(t^{-3/2+\eta})$ would follow from the strict quadrant bound with $\varepsilon_0=1/2$, for instance through a supermartingale built on $xy(x+y)$. Identifying the exponent of the tail would also need a matching lower bound. (ii) The certificate of Lemma~\ref{lem:certificate} is a property of the parity of $T^8$ only. Larger $h$ give more negative sums, and a better use of them should improve $\varepsilon_0$. (iii) For all $k$: the events above depend on $9^k\bmod2^t$ with $t\approx\log_2K$ only. So the transfer by counting cylinders does not decide each exponent. This is a limit of the method. No arithmetic obstruction is proved, and another method might not need the binary digits of $9^k$.
+\end{remark}
+
+
 \section{Limits of the criterion and computations}\label{sec:limits}
 
-Three notions must be kept apart for a reduced pair $(y,3y+2)$ coming from integers: (i) absorption of the pair process, which is the criterion of the theorems; (ii) equality of the two values at a common time of $T$; (iii) a common value reached at possibly different times. Each implies the next, and (iii) suffices for the merger of the orbits of the original numbers. In our computations, (ii) without (i) occurs only when the two orbits enter the cycle $\{1,2\}$ separately and in phase.
+Three notions must be kept apart for a reduced pair $(y,3y+2)$ coming from integers: (i) absorption of the pair process, which is the criterion of the theorems, (ii) equality of the two values at a common time of $T$, and (iii) a common value reached at possibly different times. Each implies the next, and (iii) suffices for the merger of the orbits of the original numbers. In our computations, (ii) without (i) occurs only when the two orbits enter the cycle $\{1,2\}$ separately and in phase.
 
 The criterion is not necessary. For $n=3$ and $c=1$, the reduced pair is $(8,26)$, and $T^5(26)=8$: the orbits of $8$ and $26$ end in the cycle $\{1,2\}$ with opposite phases, so the certificate on the reduced pair fails. The original numbers $7$ and $3$ still have a common value, $T^7(7)=T(3)=5$, and since the shift $6$ is even, their orbits end up equal at equal times. For $k=10$, the first common value of the orbits of $x_{10}$ and $3x_{10}+2$ is $20$, with $T^{61}(3x_{10}+2)=T^{164}(x_{10})=20$, and these orbits never meet at a common time.
 
-The table gives, for each range, the number of exponents for which each of the notions (i), (ii) and (iii) fails for the reduced pair: not absorbed, no equality at a common time, no common value found. The program is \texttt{campagne\_familles.py}; the ranges up to $20\,000$ were run on the Exocet cluster.
+The table gives, for each range, the number of exponents for which each of the notions (i), (ii) and (iii) fails for the reduced pair: not absorbed, no equality at a common time, no common value found. The program is \texttt{campagne\_familles.py}, and the ranges up to $20\,000$ were run on the Exocet cluster. Notions (i) and (ii) are decided exactly: both orbits are followed until they reach the cycle $\{1,2\}$, which happened in every case, so a failure in these columns is proven. Notion (iii) is tested on the odd terms of the two orbits, followed down to $1$. Since both orbits reach $1$ in every case, column (iii) is necessarily zero when the value $1$ is admitted. The informative certificates are the indices $(a_k,b_k)$ below and the mergers above $2^{64}$ of the Mersenne witnesses.
 
 \medskip
 \begin{center}
@@ -228,11 +580,55 @@ $M_k$, $k\le20\,000$ even & 10\,000 & 330 & 178 & 0\\
 \end{center}
 \medskip
 
-This table concerns absorption at an unbounded horizon, which the theorems do not control. The proportion of non-absorbed pairs decreases slowly: from $N=5000$ to $N=20\,000$ it goes from $7.86\,\%$ to $4.36\,\%$ for $2^n-1$ and from $6.00\,\%$ to $3.30\,\%$ for $M_k$, a factor close to $1.8$. This is compatible with a heuristic in which the orbits of an exponent $n$ have length proportional to $n$ and the tail of absorption decays like $t^{-1/2}$, which would give a cumulative proportion of order $N^{-1/2}$; we do not prove it. At the horizon of the theorems, the frequencies are much higher, in agreement with Remark~\ref{rem:const}: for the Mersenne numbers, $\tau(y_n)>\lfloor\log_2N\rfloor$ for $123$ of the $255$ exponents $2\le n\le2^8$, $479$ of $1023$ for $N=2^{10}$, $1879$ of $4095$ for $N=2^{12}$ and $7411$ of $16\,383$ for $N=2^{14}$; for $M_k$, $\tau(x_k)>\lfloor\log_2K\rfloor$ for $64$ of the $128$ even $k\le256$ and $247$ of $512$ for $K=1024$. By Remark~\ref{rem:half}, half of the exponents $n$ are absorbed in two steps, so most of the others are not absorbed within the horizon in this range. No finite table can confirm or refute a density limit.
+This table concerns absorption at an unbounded horizon. By monotonicity in the horizon, the theorems also bound this exceptional set from above, but they do not predict its observed size. The proportion of non-absorbed pairs decreases slowly: from $N=5000$ to $N=20\,000$ it goes from $7.86\,\%$ to $4.36\,\%$ for $2^n-1$ and from $6.00\,\%$ to $3.30\,\%$ for $M_k$, a factor close to $1.8$. This is compatible with a heuristic in which the orbits of an exponent $n$ have length proportional to $n$ and the tail of absorption decays like $t^{-1/2}$, which would give a cumulative proportion of order $N^{-1/2}$, which we do not prove. At the horizon of the theorems, the frequencies are much higher, in agreement with Remark~\ref{rem:const}: for the Mersenne numbers, $\tau(y_n)>\lfloor\log_2N\rfloor$ for $123$ of the $255$ exponents $2\le n\le2^8$, $479$ of $1023$ for $N=2^{10}$, $1879$ of $4095$ for $N=2^{12}$ and $7411$ of $16\,383$ for $N=2^{14}$; for $M_k$, $\tau(x_k)>\lfloor\log_2K\rfloor$ for $64$ of the $128$ even $k\le256$ and $247$ of $512$ for $K=1024$. By Remark~\ref{rem:half}, half of the exponents $n$ are absorbed in two steps, so most of the others are not absorbed within the horizon in this range. No finite table can confirm or refute a density limit.
 
 An actual failure of merger would imply that at least one of the two positive integer orbits never reaches $1$. For every positive even $k\le20\,000$, we found indices $a_k,b_k$ with $\T^{a_k}(x_k)=\T^{b_k}(3x_k+2)$. They were computed on the Exocet cluster by the program \texttt{certif\_indices.py}, and all $10\,000$ pairs $(a_k,b_k)$ were checked by the independent program \texttt{verif\_indices.py}, which recomputes $x_k$ from its definition, checks the identities of Theorem~\ref{thm:trains} on $M_k$ and $N_k$, and checks $\T^{a_k}(x_k)=\T^{b_k}(3x_k+2)$. The largest of these numbers $M_k$ has $60\,001$ binary digits, and the maximum of $a_k+b_k$ is $304\,918$, reached for $k=19\,906$. The pairs $(a_k,b_k)$ are archived with the programs.
 
-\paragraph{Formal verification.} The deterministic identities of this paper are checked in Lean~4 with Mathlib, in the file \texttt{SyracuseFamilles.lean}: Lemma~\ref{lem:mersenne}, the one-step reduction of the consecutive pair to $(y,3y+2)$, the conservation of the relation $Y=3^sX+D$ by the six rows of the kernel, the two-step absorption of Remark~\ref{rem:half}, the algebraic identities of Theorem~\ref{thm:trains} and the recurrence $u_{j+1}=u_j+2^{j+2}u_j^2$. The theorems depend only on the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The probabilistic input (item 3 of Theorem~\ref{thm:pair}), the lifting-the-exponent lemmas and the counting arguments of Theorems~A and~B are not formalized.
+\paragraph{Mersenne witnesses.} The trunk of Section~\ref{sec:trunk} also gives certificates for explicit $k$. For every even $k$ with $30\le k\le40\,000$, the orbit of $M_k$ merges at equal rank, above $2^{64}$, with the orbit of $N_k$, of a Mersenne number $2^E-1$ or of $2^E-3$, where $|E-2k-1|\le32$ and $E<3k+1$. The Mersenne band alone fails only for $k=86$, which refers to the test described (band of $E$, equal rank, height threshold $2^{64}$), not to a proof of non-merger. These certificates are mergers, not mergers within the logarithmic horizon of Theorem~D. The program is \texttt{mersenne\_bande.py}, and every merger found by fingerprints is checked again in exact integer arithmetic.
+
+\paragraph{Formal verification.} The following deterministic identities have been formalized in Lean~4 with Mathlib, in the file \texttt{lean/SyracuseFamilles.lean}: Lemma~\ref{lem:mersenne}, the one-step reduction of the consecutive pair to $(y,3y+2)$, the conservation of the relation $Y=3^sX+D$ by the six rows of the kernel, the two-step absorption of Remark~\ref{rem:half}, the algebraic identities of Theorem~\ref{thm:trains} and the recurrence $u_{j+1}=u_j+2^{j+2}u_j^2$. The file was checked with Lean~4 (version \texttt{4.37.0-rc1}) and Mathlib at commit \texttt{31ce06eaadf4a200c0e1407c5f10953cf606b8f8}. The main formalized statements are \texttt{T\_iter\_run} and \texttt{reduction\_pair} (Lemma~\ref{lem:mersenne}), \texttt{consecutive\_pair} (reduction of $(X,X+1)$ to $(y,3y+2)$), \texttt{row1} to \texttt{row4} and \texttt{row6} (the six rows of the kernel, \texttt{row3} covering rows $3$ and $5$), \texttt{two\_step\_absorption} (Remark~\ref{rem:half}), \texttt{train\_step1}, \texttt{train\_step2}, \texttt{exit\_M}, \texttt{exit\_N} and \texttt{pair\_xk} (Theorem~\ref{thm:trains}), and \texttt{lacunary\_step} (the recurrence for $u_j$). A second file, \texttt{lean/SyracuseTronc.lean}, formalizes the deterministic identities of Sections~\ref{sec:trunk}--\ref{sec:transferD}: \texttt{train\_iter} and \texttt{mersenne\_train} (the trains in the clock of $T$, Lemma~\ref{lem:trains}), \texttt{prefix\_three}, \texttt{prefix\_one} and \texttt{prefix\_last} (Lemma~\ref{lem:prefix}), \texttt{consecutive\_from\_trunk} (Corollary~\ref{cor:selfcontained}), \texttt{sharp\_A}, \texttt{sharp\_A\_step3} and \texttt{sharp\_B} (Proposition~\ref{prop:sharpAB}), \texttt{regen\_Y} and \texttt{regen\_P} (Proposition~\ref{prop:finite}), \texttt{lte\_81} (proof of Theorem~D) and \texttt{certificate}, the identity of Lemma~\ref{lem:certificate} in the integer form of Appendix~\ref{app:certificate}. The theorems depend only on the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, except \texttt{certificate}, which is evaluated by \texttt{native\_decide} and also uses its compilation axiom. The probabilistic arguments (item 3 of Theorem~\ref{thm:pair}, Sections~\ref{sec:one}--\ref{sec:proof}), the lifting-the-exponent lemmas other than \texttt{lte\_81}, and the counting arguments of Theorems~A, B and~D are not formalized.
+
+\appendix
+\section{The certificate for $h=8$}\label{app:certificate}
+
+\emph{Step 1.} For $0\le z<512$ compute $T^8(z)$ by eight applications of $T$ and put $e_8(z)=(-1)^{T^8(z)}$; exactly $256$ values equal $+1$.
+
+\emph{Step 2.} For $0\le k<128$ compute $a_k=\max_{0\le b<512}\bigl|\sum_{z<512}e_8(z)\,e_8((3^kz+b)\bmod512)\bigr|$. One has $a_{128-k}=a_k$, and for $0\le k\le64$:
+\begin{center}\small
+\begin{tabular}{r|rrrrrrrrrrrrr}
+$k$ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12\\
+$a_k$ & 512 & 240 & 108 & 108 & 88 & 84 & 104 & 92 & 112 & 88 & 132 & 108 & 124\\\hline
+$k$ & 13 & 14 & 15 & 16 & 17 & 18 & 19 & 20 & 21 & 22 & 23 & 24 & 25\\
+$a_k$ & 96 & 92 & 88 & 88 & 108 & 148 & 96 & 92 & 96 & 80 & 112 & 72 & 84\\\hline
+$k$ & 26 & 27 & 28 & 29 & 30 & 31 & 32 & 33 & 34 & 35 & 36 & 37 & 38\\
+$a_k$ & 84 & 96 & 104 & 96 & 156 & 156 & 148 & 156 & 116 & 84 & 136 & 92 & 96\\\hline
+$k$ & 39 & 40 & 41 & 42 & 43 & 44 & 45 & 46 & 47 & 48 & 49 & 50 & 51\\
+$a_k$ & 84 & 100 & 96 & 88 & 108 & 88 & 104 & 88 & 108 & 120 & 116 & 112 & 100\\\hline
+$k$ & 52 & 53 & 54 & 55 & 56 & 57 & 58 & 59 & 60 & 61 & 62 & 63 & 64\\
+$a_k$ & 100 & 92 & 96 & 108 & 104 & 92 & 104 & 112 & 100 & 96 & 140 & 272 & 124
+\end{tabular}
+\end{center}
+
+\emph{Step 3.} Only $k\equiv0,\pm1,64\pm1\pmod{128}$ have $3a_k>512$. Their positive contributions $w_k(3a_k-512)$ are $12\cdot1024=12\,288$ for $k=0$, $3\cdot208=624$ for $k=\pm1$ and $3\cdot304=912$ for $k=63,65$, in total $15\,360$. The other $123$ values of $k$ contribute $-\sum(512-3a_k)=-24\,348$. The sum is $15\,360-24\,348=-8988$, an integer evaluated before any division. Dividing by $3\cdot512$ gives $-749/128$.
+
+\emph{Minimal check.} The following program, with the standard library only, recomputes the integers $a_k$ and the sum in a few seconds. It is the file \texttt{code/verif\_certificat\_minimal.py} of the archive.
+\begin{verbatim}
+def T(z):
+    return z // 2 if z % 2 == 0 else (3 * z + 1) // 2
+e = []
+for z in range(512):
+    x = z
+    for _ in range(8):
+        x = T(x)
+    e.append(1 - 2 * (x % 2))
+a = [max(abs(sum(e[z] * e[(pow(3, k, 512) * z + b) % 512]
+                 for z in range(512))) for b in range(512))
+     for k in range(128)]
+w = [12] + [3 if k % 2 else 4 + ((k & -k).bit_length() - 1)
+            for k in range(1, 128)]
+print(sum(w[k] * max(3 * a[k] - 512, 0) - max(512 - 3 * a[k], 0)
+          for k in range(128)))        # prints -8988
+\end{verbatim}
 
 \section*{Data and code availability}
 
@@ -244,16 +640,18 @@ Computational tests have been performed using Exocet, the cluster of the Centre 
 
 \section*{Use of artificial intelligence}
 
-AI assistance was used in the mathematical research and preparation of this manuscript.
+AI assistance (Claude Sonnet 5.5 and Claude Fable 5.2, Anthropic) was used in the mathematical research and preparation of this manuscript.
 
 \begin{thebibliography}{9}
 \bibitem{Ahmed} M. M. Ahmed, The intricate labyrinth of Collatz sequences, preprint, 2016. arXiv:1602.01617
 \bibitem{Burson} R. Burson, Integer representations and trajectories of the $3x+1$ problem, preprint, 2019. arXiv:1906.10566
 \bibitem{Duran} O. J. Said Duran, Consecutive integers coalesce with density one under the Collatz map: a formally verified proof of a conjecture of Gao, preprint, version 1, 27 September 2026. \url{https://doi.org/10.5281/zenodo.23003524}
 \bibitem{Gao} G.-G. Gao, On consecutive numbers of the same height in the Collatz problem, \emph{Discrete Math.} 112 (1993), 261--267.
-\bibitem{LeenRates} D. Leen, Exact rates in Collatz synchronization, preprint, version 1, 9 October 2026. \url{https://doi.org/10.5281/zenodo.23268751}
+\bibitem{Lagarias} J. C. Lagarias, The $3x+1$ problem and its generalizations, \emph{Amer. Math. Monthly} 92 (1985), 3--23.
+\bibitem{LeenRates} D. Leen, Exact rates in Collatz synchronization, preprint, October 2026. \url{https://doi.org/10.5281/zenodo.23268751}
 \bibitem{LeenSync} D. Leen, Quantitative synchronization of Collatz trajectories, preprint, October 2026. \url{https://doi.org/10.5281/zenodo.23268755}
 \bibitem{PT} A. Petojevi\'c and S. Tamura, Coalescence of orbits, natural density of invariant sets and primes for Collatz-type maps, preprint, version 1, 29 November 2026. arXiv:2611.39424
+\bibitem{Terras} R. Terras, A stopping time problem on the positive integers, \emph{Acta Arith.} 30 (1976), 241--252.
 \bibitem{Tao} T. Tao, Almost all orbits of the Collatz map attain almost bounded values, \emph{Forum Math. Pi} 10 (2022), e12. \url{https://doi.org/10.1017/fmp.2022.8}
 \end{thebibliography}
 
