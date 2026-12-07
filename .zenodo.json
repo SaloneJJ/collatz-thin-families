@@ -8,7 +8,7 @@
       "orcid": "0009-0001-1033-5694"
     }
   ],
-  "description": "Programs (Python 3), Slurm scripts, Lean 4 / Mathlib verification and computation summaries for the paper 'Coalescence along thin exponential families in the Collatz problem' (version 2). Part 1 transfers bounds on the coalescence of Collatz orbits to the families 2^n c - 1 (including the Mersenne numbers) and 2·8^k - 5, at logarithmic horizon, with sharp order. Part 2 (new in version 2) uses the Mersenne trunk: in the 2-adic model the absorption time by the whole trunk has a finite mean, while every fixed finite set of witnesses has an infinite mean; the key input is a finite parity-correlation certificate, checked in exact arithmetic and in Lean. Version 2 adds the programs and data of part 2 (Mersenne-witness certificates for every even k up to 40 000, certificate, splitting simulations) and the Lean file SyracuseTronc.lean. Part 1 computations ran on the Exocet cluster of the Centre Commun de Calcul Intensif, Université des Antilles; part 2 on a workstation. AI assistance (Claude Sonnet 5.5 and Claude Fable 5.2, Anthropic) was used in the research, the programs, the Lean proofs and the writing.",
+  "description": "Programs (Python 3, C), Slurm scripts, Lean 4 / Mathlib verification and computation data for the preprint 'Coalescence along thin exponential families in the Collatz problem' (version 3). Main result: in the 2-adic model, every fixed finite set of Mersenne witnesses absorbs the marked point at a time of infinite mean, while the whole Mersenne trunk absorbs it at a time of finite mean; integrability rests on a finite parity-correlation certificate for T^8, checked in exact arithmetic and in Lean, and transfers to the explicit family 2·8^k - 5. Version 3 adds a stopped Lyapunov estimate for xy(x+y)^gamma; exact certificates up to depth 20 (all maxima, fingerprints, short verifier, independent floating-point check) give every survival exponent below 1.48930. It also adds eight independent splitting campaigns. The other part transfers coalescence bounds to the families 2^n c - 1 (including the Mersenne numbers) and 2·8^k - 5 with one witness, at logarithmic horizon, with sharp order. Part 1 computations ran on the Exocet cluster of the Centre Commun de Calcul Intensif, Université des Antilles; the other computations on a workstation. AI assistance (Claude Sonnet 5.5, Claude Fable 5.2 and Claude Opus 5.5, Anthropic) was used in the research, the programs, the Lean proofs and the writing.",
   "license": "MIT",
   "keywords": [
     "Collatz problem",
@@ -18,10 +18,12 @@
     "Lean 4",
     "Mathlib",
     "Mersenne trunk",
-    "least counterexample"
+    "least counterexample",
+    "survival exponent",
+    "parity correlations"
   ],
   "language": "eng",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "related_identifiers": [
     {
       "identifier": "https://github.com/SaloneJJ/collatz-thin-families",

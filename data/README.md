@@ -22,3 +22,16 @@ Ranges: `2 ≤ n ≤ 20000` for `2^n c - 1` (c = 1, 5, 7, 11); even `k ≤ 20000
 | `2026-12-07_SCISSION_N20000_T100_niv11_W1000.txt` | Output of `scission.py 20000 100 11 1000`: local survival exponents of `A_1000` on dyadic intervals up to `t = 204 800` |
 
 For every even `k` with `30 ≤ k ≤ 40000`, the orbit of `M_k` merges at equal rank, above `2^64`, with that of `N_k` (part 1, `k ≤ 20000`), of a Mersenne number `2^E - 1` or of `2^E - 3`, where `|E - 2k - 1| ≤ 32` and `E < 3k + 1` (column `r` gives 1 or 3).
+
+## Version 3: workstation, December 2026
+
+| File | Content |
+|---|---|
+| `certificates/maxima_hH.txt`, `H = 8, …, 20` | Output of `corr_ntt`: one line `k N·m_H(k)` for `0 ≤ k ≤ 2^(H-2)`; `m_H(M - k) = m_H(k)` |
+| `certificates/SHA256SUMS.txt` | SHA-256 fingerprints of these files (`sha256sum -c SHA256SUMS.txt`) |
+| `certificates/thresholds_h8-h20.txt` | Output of `seuil_exact.py`: exact roots `θ*_h`, exponents, means of `m_h` (Table 1 of the paper) |
+| `certificates/float_check_h20.txt` | Output of `controle_flottant.py 20 maxima_h20.txt 2020 2000`: 2006 sampled values recomputed in floating point, no discrepancy |
+| `splitting_campaigns/campaign_seed101.txt` … `seed108.txt` | Eight independent outputs of `scission_campagne.py 6000 100 11 1000 SEED FILE` |
+| `splitting_campaigns/analysis_8_campaigns.txt` | Output of `analyse_campagnes.py` on the eight campaigns (Remark "Numerics" of the paper) |
+
+Depth 20: `S_20(27/5000) = -515092459/32768000 < 0`, `θ*_20 = 981197635/182471622656`, `ν(θ*_20) = 546433670333/366905640582 = 1.48930…`. The fingerprint guarantees the identity of `maxima_h20.txt`, not its correctness; the computation can be rerun with `corr_ntt.c`.

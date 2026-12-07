@@ -7,7 +7,7 @@ authors:
     given-names: Jean-Jacques
     affiliation: "CRREF, Université des Antilles"
     orcid: "https://orcid.org/0009-0001-1033-5694"
-version: "2.0.0"
+version: "3.0.0"
 date-released: "2026-12-07"
 license: MIT
 keywords:
@@ -16,10 +16,12 @@ keywords:
   - coalescence
   - Mersenne numbers
   - Mersenne trunk
+  - survival exponent
+  - parity correlations
   - Lean 4
   - Mathlib
   - least counterexample
-doi: 10.5281/zenodo.24944358
+doi: 10.5281/zenodo.24912432
 repository-code: "https://github.com/SaloneJJ/collatz-thin-families"
 preferred-citation:
   type: article
@@ -31,7 +33,7 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0001-1033-5694"
   year: 2026
   status: preprint
-  notes: "Version 2 (December 2026). arXiv and HAL identifiers to be added after deposit."
+  notes: "Version 3 (December 2026). arXiv and HAL identifiers to be added after deposit."
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24912432
@@ -39,3 +41,4 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24944358
     description: "Version 2.0.0"
+  # Version 3.0.0: DOI to be added after the Zenodo release

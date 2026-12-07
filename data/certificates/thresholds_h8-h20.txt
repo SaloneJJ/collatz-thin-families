@@ -1,0 +1,106 @@
+h=20 N=2097152 M=524288
+  theta*_h = 981197635/182471622656 ~ 0.00537726
+  gamma* = (1-3theta*)/(1+3theta*) ~ 0.968249 ; nu* = 1 + gamma*/2 ~ 1.484124
+  nouveau : gamma(theta*) = (1-3theta*)/(1+theta*) ~ 0.978606 ; nu(theta*) = 3/2 - 2theta*/(1+theta*) ~ 1.489303
+  moyenne de m_h = 0.004904 ; 2^(-h/2) = 0.000977 ; rapport = 5.022
+  classes avec m_h > 1/3 : [(0, '1'), (524287, '143889/262144'), (1, '143889/262144'), (262145, '118255/262144'), (262143, '118255/262144')]
+  max de m_h hors de ces classes : 0.298227
+  theta = 27/5000 : S(theta) = -515092459/32768000 ~ -15.719374 (NEGATIVE) ; gamma < 0.968117 ; nu < 1.484058
+     nouveau : nu(theta) = 14973/10054 ~ 1.489258
+LIGNE 20 & 0.00538 & 1.4893 & 0.00490 & 5.02\\
+h=8 N=512 M=128
+  theta*_h = 6147/20864 ~ 0.29462232
+  gamma* = (1-3theta*)/(1+3theta*) ~ 0.061646 ; nu* = 1 + gamma*/2 ~ 1.030823
+  nouveau : gamma(theta*) = (1-3theta*)/(1+theta*) ~ 0.089704 ; nu(theta*) = 3/2 - 2theta*/(1+theta*) ~ 1.044852
+  moyenne de m_h = 0.219910 ; 2^(-h/2) = 0.062500 ; rapport = 3.519
+  classes avec m_h > 1/3 : [(0, '1'), (65, '17/32'), (63, '17/32'), (127, '15/32'), (1, '15/32')]
+  max de m_h hors de ces classes : 0.304688
+LIGNE 8 & 0.29463 & 1.0448 & 0.21991 & 3.52\\
+h=9 N=1024 M=256
+  theta*_h = 19945/90112 ~ 0.22133567
+  gamma* = (1-3theta*)/(1+3theta*) ~ 0.201918 ; nu* = 1 + gamma*/2 ~ 1.100959
+  nouveau : gamma(theta*) = (1-3theta*)/(1+theta*) ~ 0.275103 ; nu(theta*) = 3/2 - 2theta*/(1+theta*) ~ 1.137551
+  moyenne de m_h = 0.165237 ; 2^(-h/2) = 0.044194 ; rapport = 3.739
+  classes avec m_h > 1/3 : [(0, '1'), (129, '65/128'), (127, '65/128'), (255, '63/128'), (1, '63/128')]
+  max de m_h hors de ces classes : 0.308594
+LIGNE 9 & 0.22134 & 1.1375 & 0.16524 & 3.74\\
+h=10 N=2048 M=512
+  theta*_h = 27361/169984 ~ 0.16096221
+  gamma* = (1-3theta*)/(1+3theta*) ~ 0.348721 ; nu* = 1 + gamma*/2 ~ 1.174360
+  nouveau : gamma(theta*) = (1-3theta*)/(1+theta*) ~ 0.445418 ; nu(theta*) = 3/2 - 2theta*/(1+theta*) ~ 1.222709
+  moyenne de m_h = 0.119999 ; 2^(-h/2) = 0.031250 ; rapport = 3.840
+  classes avec m_h > 1/3 : [(0, '1'), (511, '1/2'), (257, '1/2'), (255, '1/2'), (1, '1/2')]
+  max de m_h hors de ces classes : 0.287109
+LIGNE 10 & 0.16097 & 1.2227 & 0.12000 & 3.84\\
+h=11 N=4096 M=1024
+  theta*_h = 148693/1282048 ~ 0.11598084
+  gamma* = (1-3theta*)/(1+3theta*) ~ 0.483743 ; nu* = 1 + gamma*/2 ~ 1.241871
+  nouveau : gamma(theta*) = (1-3theta*)/(1+theta*) ~ 0.584291 ; nu(theta*) = 3/2 - 2theta*/(1+theta*) ~ 1.292145
+  moyenne de m_h = 0.087577 ; 2^(-h/2) = 0.022097 ; rapport = 3.963
+  classes avec m_h > 1/3 : [(0, '1'), (1023, '263/512'), (1, '263/512'), (513, '249/512'), (511, '249/512')]
+  max de m_h hors de ces classes : 0.258789
+LIGNE 11 & 0.11599 & 1.2921 & 0.08758 & 3.96\\
+h=12 N=8192 M=2048
+  theta*_h = 53267/641536 ~ 0.08303041
+  gamma* = (1-3theta*)/(1+3theta*) ~ 0.601164 ; nu* = 1 + gamma*/2 ~ 1.300582
+  nouveau : gamma(theta*) = (1-3theta*)/(1+theta*) ~ 0.693340 ; nu(theta*) = 3/2 - 2theta*/(1+theta*) ~ 1.346670
+  moyenne de m_h = 0.064116 ; 2^(-h/2) = 0.015625 ; rapport = 4.103
+  classes avec m_h > 1/3 : [(0, '1'), (2047, '261/512'), (1, '261/512'), (1025, '251/512'), (1023, '251/512')]
+  max de m_h hors de ces classes : 0.273926
+LIGNE 12 & 0.08304 & 1.3466 & 0.06412 & 4.10\\
+h=13 N=16384 M=4096
+  theta*_h = 394017/6701056 ~ 0.05879924
+  gamma* = (1-3theta*)/(1+3theta*) ~ 0.700105 ; nu* = 1 + gamma*/2 ~ 1.350053
+  nouveau : gamma(theta*) = (1-3theta*)/(1+theta*) ~ 0.777864 ; nu(theta*) = 3/2 - 2theta*/(1+theta*) ~ 1.388932
+  moyenne de m_h = 0.046840 ; 2^(-h/2) = 0.011049 ; rapport = 4.240
+  classes avec m_h > 1/3 : [(0, '1'), (4095, '133/256'), (1, '133/256'), (2049, '123/256'), (2047, '123/256')]
+  max de m_h hors de ces classes : 0.263428
+LIGNE 13 & 0.05880 & 1.3889 & 0.04684 & 4.24\\
+h=14 N=32768 M=8192
+  theta*_h = 414913/9961472 ~ 0.04165178
+  gamma* = (1-3theta*)/(1+3theta*) ~ 0.777848 ; nu* = 1 + gamma*/2 ~ 1.388924
+  nouveau : gamma(theta*) = (1-3theta*)/(1+theta*) ~ 0.840055 ; nu(theta*) = 3/2 - 2theta*/(1+theta*) ~ 1.420027
+  moyenne de m_h = 0.033937 ; 2^(-h/2) = 0.007812 ; rapport = 4.344
+  classes avec m_h > 1/3 : [(0, '1'), (8191, '2159/4096'), (1, '2159/4096'), (4097, '1937/4096'), (4095, '1937/4096')]
+  max de m_h hors de ces classes : 0.265991
+LIGNE 14 & 0.04166 & 1.4200 & 0.03394 & 4.34\\
+h=15 N=65536 M=16384
+  theta*_h = 170903/5799936 ~ 0.02946636
+  gamma* = (1-3theta*)/(1+3theta*) ~ 0.837561 ; nu* = 1 + gamma*/2 ~ 1.418781
+  nouveau : gamma(theta*) = (1-3theta*)/(1+theta*) ~ 0.885508 ; nu(theta*) = 3/2 - 2theta*/(1+theta*) ~ 1.442754
+  moyenne de m_h = 0.024605 ; 2^(-h/2) = 0.005524 ; rapport = 4.454
+  classes avec m_h > 1/3 : [(0, '1'), (16383, '4361/8192'), (1, '4361/8192'), (8193, '3831/8192'), (8191, '3831/8192')]
+  max de m_h hors de ces classes : 0.276672
+LIGNE 15 & 0.02947 & 1.4427 & 0.02461 & 4.45\\
+h=16 N=131072 M=32768
+  theta*_h = 13376987/640647168 ~ 0.02088043
+  gamma* = (1-3theta*)/(1+3theta*) ~ 0.882103 ; nu* = 1 + gamma*/2 ~ 1.441051
+  nouveau : gamma(theta*) = (1-3theta*)/(1+theta*) ~ 0.918187 ; nu(theta*) = 3/2 - 2theta*/(1+theta*) ~ 1.459093
+  moyenne de m_h = 0.017862 ; 2^(-h/2) = 0.003906 ; rapport = 4.573
+  classes avec m_h > 1/3 : [(0, '1'), (32767, '4377/8192'), (1, '4377/8192'), (16385, '3815/8192'), (16383, '3815/8192')]
+  max de m_h hors de ces classes : 0.278656
+LIGNE 16 & 0.02089 & 1.4590 & 0.01786 & 4.57\\
+h=17 N=262144 M=65536
+  theta*_h = 77289207/5211947008 ~ 0.01482924
+  gamma* = (1-3theta*)/(1+3theta*) ~ 0.914814 ; nu* = 1 + gamma*/2 ~ 1.457407
+  nouveau : gamma(theta*) = (1-3theta*)/(1+theta*) ~ 0.941550 ; nu(theta*) = 3/2 - 2theta*/(1+theta*) ~ 1.470775
+  moyenne de m_h = 0.012947 ; 2^(-h/2) = 0.002762 ; rapport = 4.687
+  classes avec m_h > 1/3 : [(0, '1'), (65535, '17685/32768'), (1, '17685/32768'), (32769, '15083/32768'), (32767, '15083/32768')]
+  max de m_h hors de ces classes : 0.284195
+LIGNE 17 & 0.01483 & 1.4707 & 0.01295 & 4.69\\
+h=18 N=524288 M=131072
+  theta*_h = 113011143/10715660288 ~ 0.01054635
+  gamma* = (1-3theta*)/(1+3theta*) ~ 0.938663 ; nu* = 1 + gamma*/2 ~ 1.469331
+  nouveau : gamma(theta*) = (1-3theta*)/(1+theta*) ~ 0.958255 ; nu(theta*) = 3/2 - 2theta*/(1+theta*) ~ 1.479127
+  moyenne de m_h = 0.009368 ; 2^(-h/2) = 0.001953 ; rapport = 4.797
+  classes avec m_h > 1/3 : [(0, '1'), (131071, '8897/16384'), (1, '8897/16384'), (65537, '7487/16384'), (65535, '7487/16384')]
+  max de m_h hors de ces classes : 0.289726
+LIGNE 18 & 0.01055 & 1.4791 & 0.00937 & 4.80\\
+h=19 N=1048576 M=262144
+  theta*_h = 662064289/88042110976 ~ 0.00751986
+  gamma* = (1-3theta*)/(1+3theta*) ~ 0.955876 ; nu* = 1 + gamma*/2 ~ 1.477938
+  nouveau : gamma(theta*) = (1-3theta*)/(1+theta*) ~ 0.970145 ; nu(theta*) = 3/2 - 2theta*/(1+theta*) ~ 1.485073
+  moyenne de m_h = 0.006779 ; 2^(-h/2) = 0.001381 ; rapport = 4.909
+  classes avec m_h > 1/3 : [(0, '1'), (262143, '35761/65536'), (1, '35761/65536'), (131073, '29775/65536'), (131071, '29775/65536')]
+  max de m_h hors de ces classes : 0.294201
+LIGNE 19 & 0.00752 & 1.4850 & 0.00678 & 4.91\\
