@@ -52,7 +52,7 @@ Run on the Exocet cluster of the Centre Commun de Calcul Intensif, Université d
 
 ## How to cite
 
-See `CITATION.cff`. Archived version: DOI `10.5281/zenodo.XXXXXXX` (to be completed after the first release).
+See `CITATION.cff`. Archived version: DOI [`10.5281/zenodo.24912432`](https://doi.org/10.5281/zenodo.24912432) (Zenodo).
 
 ## Use of artificial intelligence
 

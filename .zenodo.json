@@ -21,6 +21,11 @@
   "language": "eng",
   "version": "1.0.0",
   "related_identifiers": [
-    {"identifier": "https://github.com/SaloneJJ/collatz-thin-families", "relation": "isSupplementTo", "scheme": "url"}
-  ]
+    {
+      "identifier": "https://github.com/SaloneJJ/collatz-thin-families",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "doi": "10.5281/zenodo.24912432"
 }

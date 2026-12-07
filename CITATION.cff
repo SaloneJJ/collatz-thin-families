@@ -16,7 +16,7 @@ keywords:
   - coalescence
   - Mersenne numbers
   - Lean 4
-# doi: 10.5281/zenodo.XXXXXXX
+doi: 10.5281/zenodo.24912432
 repository-code: "https://github.com/SaloneJJ/collatz-thin-families"
 preferred-citation:
   type: article
