@@ -43,6 +43,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24952774
     description: "Version 3.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25162244
+    description: "Version 4.0.0"
   - type: other
     value: "hal-05897188"
     description: "HAL identifier of the preprint"

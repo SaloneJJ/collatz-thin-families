@@ -108,7 +108,7 @@ Part 1 was run on the Exocet cluster of the Centre Commun de Calcul Intensif, Un
 
 ## How to cite
 
-See `CITATION.cff`. Archived versions: DOI [`10.5281/zenodo.24912432`](https://doi.org/10.5281/zenodo.24912432) (Zenodo; this DOI resolves to the latest version). Version 3.0.0: DOI [`10.5281/zenodo.24952774`](https://doi.org/10.5281/zenodo.24952774). Version 4.0.0: DOI to be added after deposit. The preprint is on HAL: [hal-05897188](https://hal.science/hal-05897188).
+See `CITATION.cff`. Archived versions: DOI [`10.5281/zenodo.24912432`](https://doi.org/10.5281/zenodo.24912432) (Zenodo; this DOI resolves to the latest version). Version 3.0.0: DOI [`10.5281/zenodo.24952774`](https://doi.org/10.5281/zenodo.24952774). Version 4.0.0: DOI [`10.5281/zenodo.25162244`](https://doi.org/10.5281/zenodo.25162244). The preprint is on HAL: [hal-05897188](https://hal.science/hal-05897188).
 
 ## Use of artificial intelligence
 
