@@ -1,0 +1,407 @@
+k=      0  flottant=16777216  exact=16777216
+k=      1  flottant= 9335424  exact= 9335424
+k=      2  flottant= 5155692  exact= 5155692
+k=1048576  flottant= 3743452  exact= 3743452
+k=2097151  flottant= 7441792  exact= 7441792
+k=2097152  flottant= 2678348  exact= 2678348
+k=1215998  flottant=   33724  exact=   33724
+k= 350436  flottant=   28312  exact=   28312
+k=  71624  flottant=   30904  exact=   30904
+k=1286577  flottant=   28224  exact=   28224
+k=1777325  flottant=   28324  exact=   28324
+k=1590417  flottant=   29744  exact=   29744
+k=1501895  flottant=   30084  exact=   30084
+k= 546530  flottant=   28844  exact=   28844
+k= 805294  flottant=   30568  exact=   30568
+k=1121481  flottant=   30096  exact=   30096
+k=1864676  flottant=   29404  exact=   29404
+k=  59038  flottant=   30300  exact=   30300
+k= 927105  flottant=   32380  exact=   32380
+k=1908546  flottant=   30100  exact=   30100
+k= 103880  flottant=   30028  exact=   30028
+k= 444175  flottant=   30092  exact=   30092
+k= 359762  flottant=   31568  exact=   31568
+k=2089773  flottant=   32472  exact=   32472
+k=1766843  flottant=   36332  exact=   36332
+k=  82122  flottant=   30756  exact=   30756
+k=1808977  flottant=   28784  exact=   28784
+k=1505739  flottant=   30784  exact=   30784
+k= 241401  flottant=   35376  exact=   35376
+k= 862461  flottant=   36348  exact=   36348
+k= 148099  flottant=   32140  exact=   32140
+k=1548141  flottant=   30140  exact=   30140
+k= 721129  flottant=   27824  exact=   27824
+k= 906159  flottant=   30156  exact=   30156
+k=1521662  flottant=   38308  exact=   38308
+k=1546371  flottant=   33172  exact=   33172
+k=1179748  flottant=   30076  exact=   30076
+k=1318651  flottant=   31036  exact=   31036
+k= 359603  flottant=   32568  exact=   32568
+k=1988378  flottant=   29636  exact=   29636
+k= 745041  flottant=   30240  exact=   30240
+k=2026201  flottant=   32104  exact=   32104
+k=1876747  flottant=   30912  exact=   30912
+k= 686124  flottant=   27708  exact=   27708
+k= 763485  flottant=   28988  exact=   28988
+k= 748850  flottant=   28496  exact=   28496
+k=1356489  flottant=   31788  exact=   31788
+k= 820438  flottant=   28684  exact=   28684
+k= 479414  flottant=   31384  exact=   31384
+k= 345305  flottant=   41228  exact=   41228
+k= 413575  flottant=   31984  exact=   31984
+k=1787370  flottant=   35760  exact=   35760
+k= 163297  flottant=   28640  exact=   28640
+k=1155801  flottant=   30308  exact=   30308
+k=1176841  flottant=   36044  exact=   36044
+k=1387496  flottant=   27036  exact=   27036
+k= 457371  flottant=   31704  exact=   31704
+k=1550440  flottant=   28040  exact=   28040
+k=1209990  flottant=   31084  exact=   31084
+k=1278371  flottant=   27644  exact=   27644
+k=1907268  flottant=   33780  exact=   33780
+k= 915596  flottant=   33628  exact=   33628
+k=1083885  flottant=   27204  exact=   27204
+k= 627187  flottant=   30604  exact=   30604
+k= 449324  flottant=   30492  exact=   30492
+k= 500774  flottant=   28476  exact=   28476
+k=2067851  flottant=   29468  exact=   29468
+k= 998355  flottant=   28788  exact=   28788
+k=1376831  flottant=   29256  exact=   29256
+k= 597478  flottant=   29628  exact=   29628
+k= 420890  flottant=   32760  exact=   32760
+k=1606564  flottant=   30580  exact=   30580
+k= 701538  flottant=   31540  exact=   31540
+k=1884556  flottant=   28152  exact=   28152
+k= 141680  flottant=   29788  exact=   29788
+k= 234544  flottant=   28580  exact=   28580
+k=1745767  flottant=   30104  exact=   30104
+k=1649963  flottant=   30604  exact=   30604
+k=  97990  flottant=   31996  exact=   31996
+k= 681866  flottant=   29628  exact=   29628
+k= 946373  flottant=   32212  exact=   32212
+k=  53418  flottant=   28692  exact=   28692
+k= 931984  flottant=   27924  exact=   27924
+k= 238544  flottant=   29028  exact=   29028
+k=1866793  flottant=   27356  exact=   27356
+k= 389292  flottant=   31168  exact=   31168
+k=1451827  flottant=   30564  exact=   30564
+k=  66976  flottant=   28856  exact=   28856
+k=1581249  flottant=   31200  exact=   31200
+k=2057713  flottant=   28452  exact=   28452
+k= 810817  flottant=   30180  exact=   30180
+k= 155161  flottant=   30820  exact=   30820
+k= 318251  flottant=   28240  exact=   28240
+k=1108625  flottant=   28528  exact=   28528
+k=1954368  flottant=   32136  exact=   32136
+k= 824788  flottant=   30528  exact=   30528
+k=1925125  flottant=   53592  exact=   53592
+k=1240019  flottant=   28032  exact=   28032
+k= 905764  flottant=   30124  exact=   30124
+k= 384424  flottant=   27680  exact=   27680
+k= 434124  flottant=   32576  exact=   32576
+k= 711689  flottant=   29560  exact=   29560
+k=1000922  flottant=   26908  exact=   26908
+k=1061420  flottant=   28388  exact=   28388
+k= 419477  flottant=   31296  exact=   31296
+k=1768954  flottant=   30508  exact=   30508
+k= 691769  flottant=   32372  exact=   32372
+k=  49404  flottant=   32856  exact=   32856
+k=1865175  flottant=   28452  exact=   28452
+k=1437707  flottant=   33672  exact=   33672
+k=1738367  flottant=   29844  exact=   29844
+k= 692422  flottant=   33020  exact=   33020
+k=1730662  flottant=   28356  exact=   28356
+k= 291819  flottant=   29644  exact=   29644
+k=1000023  flottant=   27116  exact=   27116
+k=1238381  flottant=   27844  exact=   27844
+k=1783033  flottant=   33984  exact=   33984
+k=1718055  flottant=   29008  exact=   29008
+k=1253489  flottant=   28752  exact=   28752
+k= 216073  flottant=   30992  exact=   30992
+k=1194778  flottant=   28332  exact=   28332
+k= 454856  flottant=   32856  exact=   32856
+k= 106144  flottant=   29028  exact=   29028
+k= 583898  flottant=   29412  exact=   29412
+k=1394615  flottant=   30828  exact=   30828
+k=1805460  flottant=   29988  exact=   29988
+k=1041664  flottant=   35488  exact=   35488
+k= 693427  flottant=   28688  exact=   28688
+k= 329569  flottant=   29048  exact=   29048
+k=1417170  flottant=   30968  exact=   30968
+k= 476632  flottant=   31012  exact=   31012
+k= 985999  flottant=   26580  exact=   26580
+k=1974372  flottant=   28964  exact=   28964
+k=1885737  flottant=   30108  exact=   30108
+k=1141347  flottant=   30376  exact=   30376
+k=  16533  flottant=   29472  exact=   29472
+k=1418386  flottant=   29776  exact=   29776
+k=1581994  flottant=   31216  exact=   31216
+k=  99181  flottant=   31204  exact=   31204
+k= 595017  flottant=   32712  exact=   32712
+k=1685085  flottant=   30448  exact=   30448
+k= 853920  flottant=   31996  exact=   31996
+k= 126586  flottant=   29012  exact=   29012
+k= 726308  flottant=   33976  exact=   33976
+k=1884601  flottant=   33776  exact=   33776
+k=1772304  flottant=   26916  exact=   26916
+k= 343092  flottant=   29604  exact=   29604
+k=1761476  flottant=   29880  exact=   29880
+k=1162925  flottant=   29728  exact=   29728
+k=2013999  flottant=   30540  exact=   30540
+k= 745105  flottant=   30600  exact=   30600
+k=1249040  flottant=   29188  exact=   29188
+k=1113277  flottant=   32264  exact=   32264
+k= 362348  flottant=   30196  exact=   30196
+k= 949998  flottant=   27040  exact=   27040
+k= 260923  flottant=   28928  exact=   28928
+k=2087951  flottant=   30412  exact=   30412
+k=1582699  flottant=   27864  exact=   27864
+k=  74877  flottant=   32476  exact=   32476
+k=1916097  flottant=   31236  exact=   31236
+k=1727481  flottant=   33496  exact=   33496
+k=1223170  flottant=   36116  exact=   36116
+k=1340704  flottant=   30528  exact=   30528
+k=1708603  flottant=   30476  exact=   30476
+k=1465406  flottant=   28936  exact=   28936
+k=1267400  flottant=   32428  exact=   32428
+k=1147935  flottant=   29612  exact=   29612
+k=1431419  flottant=   30496  exact=   30496
+k= 672960  flottant=   32320  exact=   32320
+k=1625503  flottant=   30816  exact=   30816
+k= 179482  flottant=   29248  exact=   29248
+k=1759759  flottant=   28484  exact=   28484
+k=2003865  flottant=   31104  exact=   31104
+k=1071569  flottant=   27676  exact=   27676
+k=1166309  flottant=   29960  exact=   29960
+k= 373662  flottant=   30964  exact=   30964
+k=1610694  flottant=   32984  exact=   32984
+k= 911248  flottant=   29060  exact=   29060
+k=1106827  flottant=   30124  exact=   30124
+k= 613495  flottant=   27704  exact=   27704
+k=1556299  flottant=   28204  exact=   28204
+k= 463005  flottant=   32040  exact=   32040
+k=1940800  flottant=   33440  exact=   33440
+k= 507214  flottant=   34544  exact=   34544
+k=1164063  flottant=   28628  exact=   28628
+k=1854444  flottant=   28204  exact=   28204
+k=  31837  flottant=   30052  exact=   30052
+k= 155368  flottant=   27352  exact=   27352
+k=1087470  flottant=   30280  exact=   30280
+k= 466872  flottant=   31408  exact=   31408
+k=1038520  flottant=   32124  exact=   32124
+k=1969159  flottant=   30984  exact=   30984
+k= 179011  flottant=   34360  exact=   34360
+k=1706486  flottant=   31972  exact=   31972
+k= 334034  flottant=   30416  exact=   30416
+k=1156145  flottant=   30276  exact=   30276
+k= 840640  flottant=   35812  exact=   35812
+k=1519368  flottant=   29396  exact=   29396
+k= 614815  flottant=   31648  exact=   31648
+k= 379056  flottant=   27780  exact=   27780
+k= 756419  flottant=   34020  exact=   34020
+k=1659791  flottant=   31048  exact=   31048
+k=1514832  flottant=   29456  exact=   29456
+k=1229207  flottant=   31144  exact=   31144
+k= 328316  flottant=   33112  exact=   33112
+k= 711700  flottant=   28496  exact=   28496
+k= 172031  flottant=   69944  exact=   69944
+k= 504435  flottant=   30192  exact=   30192
+k= 765889  flottant=   34912  exact=   34912
+k=  80110  flottant=   28476  exact=   28476
+k= 570783  flottant=   31096  exact=   31096
+k= 583644  flottant=   29908  exact=   29908
+k=1235350  flottant=   26312  exact=   26312
+k=1966606  flottant=   30464  exact=   30464
+k=1237489  flottant=   29836  exact=   29836
+k= 199162  flottant=   31420  exact=   31420
+k= 180658  flottant=   29960  exact=   29960
+k= 429541  flottant=   31280  exact=   31280
+k=1370946  flottant=   31880  exact=   31880
+k= 123005  flottant=   31808  exact=   31808
+k= 562414  flottant=   29784  exact=   29784
+k=1470216  flottant=   30904  exact=   30904
+k= 387927  flottant=   29576  exact=   29576
+k= 671227  flottant=   33932  exact=   33932
+k= 898683  flottant=   30996  exact=   30996
+k= 864402  flottant=   29484  exact=   29484
+k=1789140  flottant=   31460  exact=   31460
+k=1328546  flottant=   29964  exact=   29964
+k= 933155  flottant=   29088  exact=   29088
+k=1828890  flottant=   30692  exact=   30692
+k=1517942  flottant=   28732  exact=   28732
+k= 920322  flottant=   29720  exact=   29720
+k=1307912  flottant=   34316  exact=   34316
+k=1914647  flottant=   28360  exact=   28360
+k= 541884  flottant=   30680  exact=   30680
+k=1495695  flottant=   30052  exact=   30052
+k=1594304  flottant=   34664  exact=   34664
+k=1301761  flottant=   31112  exact=   31112
+k= 165740  flottant=   29076  exact=   29076
+k=2061682  flottant=   29200  exact=   29200
+k=1657022  flottant=   30872  exact=   30872
+k=1469128  flottant=   31252  exact=   31252
+k= 882280  flottant=   27760  exact=   27760
+k= 678546  flottant=   30020  exact=   30020
+k= 883127  flottant=   34724  exact=   34724
+k=1324823  flottant=   31744  exact=   31744
+k=1706275  flottant=   29248  exact=   29248
+k=1772923  flottant=   31156  exact=   31156
+k= 245555  flottant=   28300  exact=   28300
+k= 170601  flottant=   31852  exact=   31852
+k=1324066  flottant=   28032  exact=   28032
+k=1792514  flottant=   36492  exact=   36492
+k=1981921  flottant=   29940  exact=   29940
+k= 672293  flottant=   27024  exact=   27024
+k=1737975  flottant=   32340  exact=   32340
+k=1537391  flottant=   29708  exact=   29708
+k=1031518  flottant=   30164  exact=   30164
+k=1322374  flottant=   29308  exact=   29308
+k= 147080  flottant=   28240  exact=   28240
+k=1242531  flottant=   29532  exact=   29532
+k=1868388  flottant=   30924  exact=   30924
+k= 726133  flottant=   29232  exact=   29232
+k=1672639  flottant=   31628  exact=   31628
+k=1540742  flottant=   30676  exact=   30676
+k=2089769  flottant=   29524  exact=   29524
+k=  68442  flottant=   31284  exact=   31284
+k=1793686  flottant=   29436  exact=   29436
+k= 762106  flottant=   29260  exact=   29260
+k=1846172  flottant=   33096  exact=   33096
+k= 798034  flottant=   30316  exact=   30316
+k=1804554  flottant=   31960  exact=   31960
+k= 262901  flottant=   44840  exact=   44840
+k=1914290  flottant=   30368  exact=   30368
+k=  13241  flottant=   30972  exact=   30972
+k=1641740  flottant=   33124  exact=   33124
+k=1604102  flottant=   31056  exact=   31056
+k=1067823  flottant=   29268  exact=   29268
+k= 239551  flottant=   31988  exact=   31988
+k= 143145  flottant=   31144  exact=   31144
+k=1767250  flottant=   31300  exact=   31300
+k=1638028  flottant=   30428  exact=   30428
+k=1469060  flottant=   30124  exact=   30124
+k=1144512  flottant=   31708  exact=   31708
+k= 707385  flottant=   29228  exact=   29228
+k= 602281  flottant=   29764  exact=   29764
+k= 266596  flottant=   31336  exact=   31336
+k=1946923  flottant=   31236  exact=   31236
+k= 508915  flottant=   31344  exact=   31344
+k= 283532  flottant=   28772  exact=   28772
+k=1776258  flottant=   32764  exact=   32764
+k=1984881  flottant=   28576  exact=   28576
+k= 610585  flottant=   28304  exact=   28304
+k=1298288  flottant=   29164  exact=   29164
+k= 492267  flottant=   29636  exact=   29636
+k=  74376  flottant=   33836  exact=   33836
+k= 874809  flottant=   31340  exact=   31340
+k= 827626  flottant=   29260  exact=   29260
+k=1456216  flottant=   30160  exact=   30160
+k=1309378  flottant=   36840  exact=   36840
+k=1126460  flottant=   30840  exact=   30840
+k=1192558  flottant=   28112  exact=   28112
+k=1804838  flottant=   29420  exact=   29420
+k=2068983  flottant=   30704  exact=   30704
+k=1238339  flottant=   35316  exact=   35316
+k=1418426  flottant=   30580  exact=   30580
+k=  93225  flottant=   27836  exact=   27836
+k= 923586  flottant=   31500  exact=   31500
+k= 642002  flottant=   30864  exact=   30864
+k= 265588  flottant=   33068  exact=   33068
+k= 585799  flottant=   31240  exact=   31240
+k= 471385  flottant=   30484  exact=   30484
+k=1302250  flottant=   27644  exact=   27644
+k=1051116  flottant=   31040  exact=   31040
+k= 464745  flottant=   26784  exact=   26784
+k= 332728  flottant=   31248  exact=   31248
+k= 340965  flottant=   29932  exact=   29932
+k= 141778  flottant=   28928  exact=   28928
+k=2000127  flottant=   38612  exact=   38612
+k= 148036  flottant=   31964  exact=   31964
+k=1108678  flottant=   32772  exact=   32772
+k=1141138  flottant=   38792  exact=   38792
+k=1769203  flottant=   31912  exact=   31912
+k=  28801  flottant=   30980  exact=   30980
+k= 828157  flottant=   32660  exact=   32660
+k= 297185  flottant=   28620  exact=   28620
+k= 552334  flottant=   31488  exact=   31488
+k= 738495  flottant=   36016  exact=   36016
+k= 911598  flottant=   34916  exact=   34916
+k=2049843  flottant=   27812  exact=   27812
+k= 256743  flottant=   31232  exact=   31232
+k= 596839  flottant=   28264  exact=   28264
+k=1090445  flottant=   30280  exact=   30280
+k=    171  flottant=   29736  exact=   29736
+k=1619680  flottant=   34224  exact=   34224
+k= 191162  flottant=   30912  exact=   30912
+k=1766953  flottant=   32776  exact=   32776
+k= 192094  flottant=   28200  exact=   28200
+k=  75128  flottant=   28856  exact=   28856
+k= 584565  flottant=   30676  exact=   30676
+k= 610441  flottant=   31832  exact=   31832
+k=  58602  flottant=   30640  exact=   30640
+k=1484273  flottant=   30588  exact=   30588
+k=1737954  flottant=   28928  exact=   28928
+k=  35133  flottant=   34800  exact=   34800
+k=2083001  flottant=   30388  exact=   30388
+k= 343119  flottant=   29532  exact=   29532
+k=1914679  flottant=   29580  exact=   29580
+k=1368050  flottant=   28732  exact=   28732
+k=1200110  flottant=   28624  exact=   28624
+k= 144603  flottant=   29784  exact=   29784
+k= 698172  flottant=   30580  exact=   30580
+k= 872039  flottant=   29544  exact=   29544
+k=1288334  flottant=   35860  exact=   35860
+k= 482222  flottant=   32616  exact=   32616
+k= 599472  flottant=   30688  exact=   30688
+k= 660435  flottant=   28764  exact=   28764
+k= 586487  flottant=   33752  exact=   33752
+k= 465364  flottant=   26772  exact=   26772
+k=1794966  flottant=   26908  exact=   26908
+k= 824974  flottant=   29132  exact=   29132
+k= 718551  flottant=   29304  exact=   29304
+k= 865038  flottant=   32400  exact=   32400
+k= 269242  flottant=   31516  exact=   31516
+k=1116544  flottant=   33000  exact=   33000
+k= 415079  flottant=   31148  exact=   31148
+k= 535312  flottant=   27900  exact=   27900
+k= 482941  flottant=   29524  exact=   29524
+k=1804655  flottant=   28440  exact=   28440
+k=1500560  flottant=   28560  exact=   28560
+k= 269246  flottant=   31476  exact=   31476
+k= 860403  flottant=   32796  exact=   32796
+k=1586987  flottant=   28040  exact=   28040
+k=1402809  flottant=   29708  exact=   29708
+k= 415791  flottant=   28652  exact=   28652
+k=1039055  flottant=   26944  exact=   26944
+k= 619411  flottant=   28668  exact=   28668
+k=1550466  flottant=   31120  exact=   31120
+k=1783182  flottant=   32188  exact=   32188
+k=1927271  flottant=   29832  exact=   29832
+k= 910558  flottant=   29580  exact=   29580
+k= 669081  flottant=   28568  exact=   28568
+k=1036941  flottant=   32128  exact=   32128
+k=1406428  flottant=   26028  exact=   26028
+k= 160803  flottant=   27908  exact=   27908
+k= 403611  flottant=   29176  exact=   29176
+k= 546518  flottant=   29416  exact=   29416
+k= 640199  flottant=   31992  exact=   31992
+k= 294854  flottant=   32192  exact=   32192
+k=1563342  flottant=   28648  exact=   28648
+k= 131751  flottant=   27964  exact=   27964
+k= 149559  flottant=   31764  exact=   31764
+k=1873629  flottant=   33652  exact=   33652
+k= 223587  flottant=   31168  exact=   31168
+k= 683807  flottant=   32888  exact=   32888
+k=1113751  flottant=   29504  exact=   29504
+k=1464558  flottant=   29780  exact=   29780
+k= 864637  flottant=   31012  exact=   31012
+k=1947041  flottant=   29276  exact=   29276
+k=1416535  flottant=   30828  exact=   30828
+k=1261218  flottant=   28936  exact=   28936
+k= 387813  flottant=   27972  exact=   27972
+k=1795227  flottant=   30184  exact=   30184
+k=2013337  flottant=   29600  exact=   29600
+k= 437955  flottant=   33268  exact=   33268
+k=1693470  flottant=   30140  exact=   30140
+k=1584367  flottant=   27568  exact=   27568
+h=23 : 406 pentes contrôlées, 0 désaccord(s) ; écart max à un entier 1.86e-09 ; 115 s

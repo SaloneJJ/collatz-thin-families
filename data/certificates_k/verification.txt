@@ -1,0 +1,6 @@
+Output of: python3 code/verif_certificats.py FILE 20000 20000 1 (20 000 random certificates per file and the longest one; exact integers for k <= 20000, independent residues otherwise)
+certificates_k_1000002_4000000.txt: 1500000 certificates, 20001 checked (including the longest, k=2652068, n=517323), 0 failures
+certificates_k_100002_1000000.txt: 450000 certificates, 20001 checked (including the longest, k=354704, n=916029), 0 failures
+certificates_k_2_100000.txt: 49990 certificates, 20000 checked (including the longest, k=98988, n=22942), 0 failures
+certificates_k_4000002_7000000.txt: 1500000 certificates, 20001 checked (including the longest, k=6205914, n=291476), 0 failures
+certificates_k_7000002_10000000.txt: 1500000 certificates, 20001 checked (including the longest, k=7594854, n=284852), 0 failures

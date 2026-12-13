@@ -7,8 +7,8 @@ authors:
     given-names: Jean-Jacques
     affiliation: "CRREF, Université des Antilles"
     orcid: "https://orcid.org/0009-0001-1033-5694"
-version: "3.0.0"
-date-released: "2026-12-07"
+version: "4.0.0"
+date-released: "2026-12-13"
 license: MIT
 keywords:
   - Collatz problem
@@ -21,7 +21,6 @@ keywords:
   - Lean 4
   - Mathlib
   - least counterexample
-doi: 10.5281/zenodo.24952774
 repository-code: "https://github.com/SaloneJJ/collatz-thin-families"
 preferred-citation:
   type: article
@@ -33,7 +32,7 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0001-1033-5694"
   year: 2026
   status: preprint
-  notes: "Version 3 (December 2026). arXiv and HAL identifiers to be added after deposit."
+  notes: "Version 4 (December 2026). HAL: hal-05897188. arXiv identifier to be added after transfer."
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24912432
@@ -44,3 +43,6 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24952774
     description: "Version 3.0.0"
+  - type: other
+    value: "hal-05897188"
+    description: "HAL identifier of the preprint"

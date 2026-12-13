@@ -35,3 +35,18 @@ For every even `k` with `30 ≤ k ≤ 40000`, the orbit of `M_k` merges at equal
 | `splitting_campaigns/analysis_8_campaigns.txt` | Output of `analyse_campagnes.py` on the eight campaigns (Remark "Numerics" of the paper) |
 
 Depth 20: `S_20(27/5000) = -515092459/32768000 < 0`, `θ*_20 = 981197635/182471622656`, `ν(θ*_20) = 546433670333/366905640582 = 1.48930…`. The fingerprint guarantees the identity of `maxima_h20.txt`, not its correctness; the computation can be rerun with `corr_ntt.c`.
+
+## Version 4: workstation, December 2026
+
+| File | Content |
+|---|---|
+| `certificates_k/certificates_k_A_B.txt.xz` | Output of `p28_certification.py`, sorted by `k`, compressed with `xz`: one line `k s n H c` per even `k` with `A ≤ k ≤ B`. `s` is the Mersenne witness (`-2k ≤ s < k`), `n` the absorption time, `H` the stage horizon, `c` the number of distinct witness classes left at absorption. `None` marks the `k` not handled by the program (`k ≤ 18` and `k = 86`, decided by `exceptions_exactes.py`). |
+| `certificates_k/SHA256SUMS.txt` | SHA-256 fingerprints of the uncompressed files |
+| `certificates/maxima_h21.txt`, `certificates/maxima_h22.txt`, `certificates/maxima_h23.txt` | Output of `corr_ntt2` (Exocet cluster, job array `p13_corr.slurm`): one line `k N·m_H(k)` for `0 ≤ k ≤ 2^(H-2)`; fingerprints in `certificates/SHA256SUMS_h21_h22.txt` |
+| `certificates/thresholds_h21.txt`, `certificates/thresholds_h22.txt`, `certificates/thresholds_h23.txt` | Output of `p13_seuil.py`: exact roots `θ*_21 = 5809281421/1507267182592`, `θ*_22 = 2146309701/776135507968`, `θ*_23 = 50540956869/25441574322176`, exponents `1.49232…`, `1.49448…`, `1.49603…` |
+| `certificates/float_check_h21.txt`, `certificates/float_check_h22.txt`, `certificates/float_check_h23.txt` | Output of `controle_flottant.py H FILE SEED 400`: 406 values per depth recomputed in floating point, no discrepancy |
+| `certificates_k/verification.txt` | Output of `verif_certificats.py FILE 20000 20000 1` on each file: 20 000 random certificates per file and the longest one, no failure |
+| `certificates_k/verification_complete.txt` | Output of `verif_complete.py`: coverage check and check of every certificate |
+
+Even `k` from 2 to 10^7: every even `k ≥ 20` other than 86 (4 999 990 values) is certified; the largest absorption time is `n = 916 029` (`k = 354 704`, `s = -972`). The exceptions `k = 2, 4, 16, 86` are not absorbed by any admissible witness (`exceptions_exactes.py`); their `M_k` reach 1 at times 31, 83, 390, 1608.
+

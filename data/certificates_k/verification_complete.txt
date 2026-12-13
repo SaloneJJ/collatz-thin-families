@@ -1,0 +1,5 @@
+files: 5
+certified k: 4999990 ; expected: 4999990 ; duplicates: 0
+coverage of certified k: OK
+lines without certificate: [2, 4, 6, 8, 10, 12, 14, 16, 18, 86] -> OK
+certificates checked: 4999990 ; failures: 0

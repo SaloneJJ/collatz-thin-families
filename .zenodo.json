@@ -8,7 +8,7 @@
       "orcid": "0009-0001-1033-5694"
     }
   ],
-  "description": "Programs (Python 3, C), Slurm scripts, Lean 4 / Mathlib verification and computation data for the preprint 'Coalescence along thin exponential families in the Collatz problem' (version 3). Main result: in the 2-adic model, every fixed finite set of Mersenne witnesses absorbs the marked point at a time of infinite mean, while the whole Mersenne trunk absorbs it at a time of finite mean; integrability rests on a finite parity-correlation certificate for T^8, checked in exact arithmetic and in Lean, and transfers to the explicit family 2·8^k - 5. Version 3 adds a stopped Lyapunov estimate for xy(x+y)^gamma; exact certificates up to depth 20 (all maxima, fingerprints, short verifier, independent floating-point check) give every survival exponent below 1.48930. It also adds eight independent splitting campaigns. The other part transfers coalescence bounds to the families 2^n c - 1 (including the Mersenne numbers) and 2·8^k - 5 with one witness, at logarithmic horizon, with sharp order. Part 1 computations ran on the Exocet cluster of the Centre Commun de Calcul Intensif, Université des Antilles; the other computations on a workstation. AI assistance (Claude Sonnet 5.5, Claude Fable 5.2 and Claude Opus 5.5, Anthropic) was used in the research, the programs, the Lean proofs and the writing.",
+  "description": "Programs (Python 3, C), Slurm scripts, Lean 4 / Mathlib verification and computation data for the preprint 'Coalescence along thin exponential families in the Collatz problem' (version 4). Main result: in the 2-adic model, every fixed finite set of Mersenne witnesses absorbs the marked point at a time of infinite mean, while the whole Mersenne trunk absorbs it at a time of finite mean; integrability rests on a finite parity-correlation certificate for T^8, checked in exact arithmetic and in Lean, and transfers to the explicit family 2·8^k - 5. Exact certificates up to depth 23 (depths 21 to 23 computed on the Exocet cluster for version 4) give every survival exponent below 1.49603. Version 4 adds an exact criterion for absorption, testable on residues modulo 2^(1.6t+9) whatever the size of k, and certificates for every even k up to 10^7: the orbit of 2·8^k - 5 merges at equal rank with that of a Mersenne number 2^E - 1 smaller than it, except for k = 2, 4, 16, 86, where no admissible smaller Mersenne witness gives an equal-rank absorption (these four numbers reach 1). The bound on exceptions holds for all positive k. It also adds a metric version for almost every 2-adic twist of the family, which does not decide the untwisted family. Part 1 computations ran on the Exocet cluster of the Centre Commun de Calcul Intensif, Université des Antilles; the other computations on a workstation. AI assistance (Claude Sonnet 5.5, Claude Fable 5.2 and Claude Opus 5.5, Anthropic) was used in the research, the programs, the Lean proofs and the writing.",
   "license": "MIT",
   "keywords": [
     "Collatz problem",
@@ -23,7 +23,7 @@
     "parity correlations"
   ],
   "language": "eng",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "related_identifiers": [
     {
       "identifier": "https://github.com/SaloneJJ/collatz-thin-families",
